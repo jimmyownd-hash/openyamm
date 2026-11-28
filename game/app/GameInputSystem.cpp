@@ -348,14 +348,23 @@ void GameInputSystem::updateFromEngineInput(
 
 #if !defined(__ANDROID__) && !defined(OPENYAMM_IOS)
     // Keys the gamepad holds count as held keys (its press events already went through handleSdlEvent).
-    if (!blockGameplayInput)
+    // Same rule as the physical keyboard above: a key held while gameplay input was blocked stays ignored until it is
+    // released, so the Start (Escape) that opened a menu cannot close it again a frame later.
+    for (int scancode = SDL_SCANCODE_UNKNOWN + 1; scancode < SDL_SCANCODE_COUNT; ++scancode)
     {
-        for (int scancode = SDL_SCANCODE_UNKNOWN + 1; scancode < SDL_SCANCODE_COUNT; ++scancode)
+        const bool gamepadHeld = m_gamepad.keyHeld(static_cast<SDL_Scancode>(scancode));
+
+        if (blockGameplayInput)
         {
-            if (m_gamepad.keyHeld(static_cast<SDL_Scancode>(scancode)))
-            {
-                m_frame.keyboardHeld[scancode] = true;
-            }
+            m_gamepadSuppressKeyUntilReleased[scancode] = gamepadHeld;
+        }
+        else if (!gamepadHeld)
+        {
+            m_gamepadSuppressKeyUntilReleased[scancode] = false;
+        }
+        else if (!m_gamepadSuppressKeyUntilReleased[scancode])
+        {
+            m_frame.keyboardHeld[scancode] = true;
         }
     }
 #endif
