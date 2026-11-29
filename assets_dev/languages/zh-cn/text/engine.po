@@ -20720,7 +20720,7 @@ msgstr "沃伦"
 # imported from terms.engine.po
 #: assets_dev/engine/data_tables/house_data.txt:47
 msgid "Nighon tunnels"
-msgstr "尼弘隧道"
+msgstr "尼根隧道"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/house_data.txt:470
@@ -35254,7 +35254,7 @@ msgstr "红矮人矿坑"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/map_stats.txt:112
 msgid "Nighon Tunnels"
-msgstr "尼弘隧道"
+msgstr "尼根隧道"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/map_stats.txt:114
@@ -35836,7 +35836,7 @@ msgstr "晨昏岛"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/map_stats.txt:72
 msgid "Mount Nighon"
-msgstr "尼弘山"
+msgstr "尼根山"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/map_stats.txt:73
@@ -57973,7 +57973,7 @@ msgstr "船期"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:1273
 msgid "Nighon Tunnel"
-msgstr "尼弘隧道"
+msgstr "尼根隧道"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:1274
@@ -116144,3 +116144,19 @@ msgstr "通关于{date}"
 # imported from packs (base v1.21)
 #~ msgid ", {hidden} hidden, not counted"
 #~ msgstr "，另有 {hidden} 个隐藏未计入"
+
+msgid "The quest items are the host's world's: they stay where they lie"
+msgstr "任务物品属于房主的世界：它们留在原地，不会跟你走"
+
+msgid "Hit points: {hp} / {max}"
+msgstr "生命值：{hp} / {max}"
+
+msgid "{text}\nHit points: {hp} / {max}"
+msgstr "{text}\n生命值：{hp} / {max}"
+
+msgid "{source} ({count})"
+msgstr "{source}（{count}）"
+
+msgid "Warded by {sources}"
+msgstr "受{sources}庇护"
+
