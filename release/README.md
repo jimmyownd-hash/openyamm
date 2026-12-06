@@ -3,7 +3,7 @@
 游戏本体是 [pjasicek/openyamm](https://github.com/pjasicek/openyamm)，请先到原作者仓库获取游戏。这里只是给中文玩家整理的三样附件。手柄功能已提交给作者（[PR #87](https://github.com/pjasicek/openyamm/pull/87)），作者合并之前可以先用这里的版本。
 
 ## 1. 手柄版（Windows）
-- 下载 `OpenYAMM-3.10-gamepad-windows.zip`，解压后覆盖游戏 `app\3.10\` 里的同名文件。**覆盖前请先备份原来的 openyamm.exe。**
+- 下载 `OpenYAMM-3.10-gamepad-windows.zip`，解压后只需要里面的 `OpenYAMM\app\3.10\openyamm.exe`，覆盖到你游戏目录的 `app\3.10\openyamm.exe`。**覆盖前请先备份原来的 openyamm.exe。**
 - 接上 Xbox 风格手柄直接启动，第一次运行会在游戏目录生成 `gamepad.ini`，里面有完整的键位说明，可自行修改（改完重启生效）。
 
 **走路（视角模式）**
