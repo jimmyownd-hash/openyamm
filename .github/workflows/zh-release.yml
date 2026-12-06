@@ -20,7 +20,7 @@ jobs:
       - name: Package
         run: |
           (cd win && zip -r -9 ../OpenYAMM-3.10-gamepad-windows.zip .)
-          { cat release/README.md; echo; echo '压缩包内容 / zip contents:'; echo '```'; unzip -l OpenYAMM-3.10-gamepad-windows.zip | tail -n +4 | head -40; echo '```'; } > notes.md
+          { cat release/README.md; echo; echo '压缩包内容 / zip contents:'; echo '```'; unzip -Z1 OpenYAMM-3.10-gamepad-windows.zip | grep -v '/$' | grep -v shaders | head -60; echo '```'; } > notes.md
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
