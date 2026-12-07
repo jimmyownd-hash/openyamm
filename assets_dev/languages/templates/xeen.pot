@@ -10371,10 +10371,6 @@ msgid ""
 "Locked, and warded from both sides. The key is upstairs, with the heretics. A rope hangs from a window on the north wall."
 msgstr ""
 
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:33 assets_dev/worlds/xeen/events/common/xeen_quests.lua:1075
-msgid "Fortune"
-msgstr ""
-
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:835 assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:837 assets_dev/worlds/xeen/events/common/xeen_quests.lua:10751
 #: assets_dev/worlds/xeen/events/common/xeen_quests.lua:10771
 msgid "Thank you for sparing my life. I shall be going now."
@@ -13547,10 +13543,6 @@ msgstr ""
 msgid "Slime lords shall rule. Probably. We are waiting for a sign."
 msgstr ""
 
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:260 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4190
-msgid "Prices"
-msgstr ""
-
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1496 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4191
 msgid ""
 "Paid up front, because in Rivercity the customer is gone by morning, and so is the sword."
@@ -13616,11 +13608,6 @@ msgid ""
 "For 2,000 gold I will teach you how to use the stars to keep from getting lost. Nobody pays. Nobody ever gets lost either. I don't understand it."
 msgstr ""
 
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:269 assets_dev/worlds/xeen/data_tables/npc_topic.txt:285 assets_dev/worlds/xeen/data_tables/npc_topic.txt:381
-#: assets_dev/worlds/xeen/events/common/xeen_quests.lua:4226 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4296 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4712
-msgid "The King"
-msgstr ""
-
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1505 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4227
 msgid ""
 "King Burlock holds court at his castle north of here. Only Crusaders pass the inner gate. Earn the title and he may see you."
@@ -13662,18 +13649,9 @@ msgid ""
 "I see that you are pale and weak. Bodybuilding will put some meat on your bones. I teach it; the meat is extra."
 msgstr ""
 
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:274 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4246
-msgid "Fighting"
-msgstr ""
-
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1510 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4247
 msgid ""
 "Fighting is simple. Hit them before they hit you. The rest is details, and I teach the details."
-msgstr ""
-
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:275 assets_dev/worlds/xeen/data_tables/npc_topic.txt:311 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4250
-#: assets_dev/worlds/xeen/events/common/xeen_quests.lua:4432
-msgid "Work"
 msgstr ""
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1511 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4251
@@ -13709,11 +13687,6 @@ msgstr ""
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1515 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4269
 msgid "A hundred gold. The lake is free; the scroll isn't."
-msgstr ""
-
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:279 assets_dev/worlds/xeen/data_tables/npc_topic.txt:345 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4272
-#: assets_dev/worlds/xeen/events/common/xeen_quests.lua:4568
-msgid "Taxes"
 msgstr ""
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1522 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4273
@@ -14303,10 +14276,6 @@ msgid ""
 "There is a passage in the sewer that leads a long ways under the desert."
 msgstr ""
 
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:350 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4588
-msgid "Roads"
-msgstr ""
-
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1668 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4589
 msgid ""
 "Six roads meet here. One goes to Castleview, one to Sandcaster, and the other four go somewhere expensive."
@@ -14425,10 +14394,6 @@ msgid ""
 "Young vampires think it's all capes and castles. It's mostly avoiding windows."
 msgstr ""
 
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:366 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4652
-msgid "Traps"
-msgstr ""
-
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1684 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4653
 msgid ""
 "The best trap is the one you built yourself and forgot about. I should know."
@@ -14504,10 +14469,6 @@ msgstr ""
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1693 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4689
 msgid ""
 "I am the castle Armsmaster. I will teach you to use your weapons more accurately in combat, if you like."
-msgstr ""
-
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:376 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4692
-msgid "Astrology"
 msgstr ""
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1694 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4693
@@ -14622,10 +14583,6 @@ msgid ""
 "High collars are out of fashion now. I have four hundred left. Want one? Want ten?"
 msgstr ""
 
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:391 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4752
-msgid "Graves"
-msgstr ""
-
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1709 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4753
 msgid ""
 "The Count's guests didn't stay buried. I'm paid by the burial, so I'm not complaining."
@@ -14665,10 +14622,6 @@ msgstr ""
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1713 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4769
 msgid ""
 "The dials are set to the right hour now. Which one? All of them. That's the trick of a sundial."
-msgstr ""
-
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:396 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4772
-msgid "Locks"
 msgstr ""
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1714 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4773
@@ -14943,10 +14896,6 @@ msgstr ""
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1751 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4921
 msgid ""
 "The black tower on the rim? Sealed. Old as the world. His Majesty says not to knock."
-msgstr ""
-
-#: assets_dev/worlds/xeen/data_tables/npc_topic.txt:432 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4924
-msgid "Mountains"
 msgstr ""
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1752 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4925
@@ -19082,6 +19031,48 @@ msgstr ""
 
 #: assets_dev/worlds/xeen/events/maps/xeen_d1.lua:640
 msgid "Justine's lean-to"
+msgstr ""
+
+#: assets_dev/worlds/xeen/events/maps/xeen_d1.lua:646 assets_dev/worlds/xeen/events/maps/xeen_d1.lua:683 assets_dev/worlds/xeen/events/maps/xeen_d4.lua:356
+#: assets_dev/worlds/xeen/events/maps/xeen_d5.lua:71 assets_dev/worlds/xeen/events/maps/xeen_d6.lua:292 assets_dev/worlds/xeen/events/maps/xeen_d6.lua:342
+#: assets_dev/worlds/xeen/events/maps/xeen_dd04.lua:200 assets_dev/worlds/xeen/events/maps/xeen_dd05.lua:481 assets_dev/worlds/xeen/events/maps/xeen_dd09.lua:619
+#: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:613 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:622 assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:150
+#: assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:159 assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:168 assets_dev/worlds/xeen/events/maps/xeen_dd25.lua:104
+#: assets_dev/worlds/xeen/events/maps/xeen_x1.lua:392 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:404 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:416
+#: assets_dev/worlds/xeen/events/maps/xeen_x1.lua:428 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:697 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:704
+#: assets_dev/worlds/xeen/events/maps/xeen_x1.lua:711 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:799 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:809
+#: assets_dev/worlds/xeen/events/maps/xeen_x1.lua:982 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:583 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:598
+#: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:862 assets_dev/worlds/xeen/events/maps/xeen_x3.lua:397 assets_dev/worlds/xeen/events/maps/xeen_x3.lua:490
+#: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:635 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:669 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:385
+#: assets_dev/worlds/xeen/events/maps/xeen_x5.lua:395 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:415 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:473
+#: assets_dev/worlds/xeen/events/maps/xeen_x5.lua:496 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:563 assets_dev/worlds/xeen/events/maps/xeen_x6.lua:97
+#: assets_dev/worlds/xeen/events/maps/xeen_x7.lua:341 assets_dev/worlds/xeen/events/maps/xeen_x7.lua:54 assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:298
+#: assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:307 assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:316 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:312
+#: assets_dev/worlds/xeen/events/maps/xeen_xd14.lua:144 assets_dev/worlds/xeen/events/maps/xeen_xd21.lua:243 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:190
+#: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:199 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:208 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:217
+#: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:226 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:235
+msgid "Food by the fire (+{food}), and a ring in the ashes."
+msgstr ""
+
+#: assets_dev/worlds/xeen/events/maps/xeen_d1.lua:646 assets_dev/worlds/xeen/events/maps/xeen_d1.lua:683 assets_dev/worlds/xeen/events/maps/xeen_d4.lua:356
+#: assets_dev/worlds/xeen/events/maps/xeen_d5.lua:71 assets_dev/worlds/xeen/events/maps/xeen_d6.lua:292 assets_dev/worlds/xeen/events/maps/xeen_d6.lua:342
+#: assets_dev/worlds/xeen/events/maps/xeen_dd04.lua:200 assets_dev/worlds/xeen/events/maps/xeen_dd05.lua:481 assets_dev/worlds/xeen/events/maps/xeen_dd09.lua:619
+#: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:613 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:622 assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:150
+#: assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:159 assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:168 assets_dev/worlds/xeen/events/maps/xeen_dd25.lua:104
+#: assets_dev/worlds/xeen/events/maps/xeen_x1.lua:392 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:404 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:416
+#: assets_dev/worlds/xeen/events/maps/xeen_x1.lua:428 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:697 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:704
+#: assets_dev/worlds/xeen/events/maps/xeen_x1.lua:711 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:799 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:809
+#: assets_dev/worlds/xeen/events/maps/xeen_x1.lua:982 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:583 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:598
+#: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:862 assets_dev/worlds/xeen/events/maps/xeen_x3.lua:397 assets_dev/worlds/xeen/events/maps/xeen_x3.lua:490
+#: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:635 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:669 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:385
+#: assets_dev/worlds/xeen/events/maps/xeen_x5.lua:395 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:415 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:473
+#: assets_dev/worlds/xeen/events/maps/xeen_x5.lua:496 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:563 assets_dev/worlds/xeen/events/maps/xeen_x6.lua:97
+#: assets_dev/worlds/xeen/events/maps/xeen_x7.lua:341 assets_dev/worlds/xeen/events/maps/xeen_x7.lua:54 assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:298
+#: assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:307 assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:316 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:312
+#: assets_dev/worlds/xeen/events/maps/xeen_xd14.lua:144 assets_dev/worlds/xeen/events/maps/xeen_xd21.lua:243 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:190
+#: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:199 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:208 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:217
+#: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:226 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:235
+msgid "You find food by the fire (+{food})."
 msgstr ""
 
 #: assets_dev/worlds/xeen/data_tables/house_data.txt:7 assets_dev/worlds/xeen/events/maps/xeen_d1.lua:65 assets_dev/worlds/xeen/events/maps/xeen_d1.lua:67
@@ -25195,10 +25186,6 @@ msgstr ""
 msgid "Security post"
 msgstr ""
 
-#: assets_dev/worlds/xeen/events/maps/xeen_dd22.lua:94 assets_dev/worlds/xeen/events/maps/xeen_dd22.lua:96
-msgid "Stores"
-msgstr ""
-
 #: assets_dev/worlds/xeen/events/maps/xeen_dd22.lua:106 assets_dev/worlds/xeen/events/maps/xeen_dd22.lua:99
 msgid "Tool rack"
 msgstr ""
@@ -28526,10 +28513,6 @@ msgstr ""
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:868
 msgid "Nystor's landing"
-msgstr ""
-
-#: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:877
-msgid "Desert"
 msgstr ""
 
 #: assets_dev/worlds/xeen/data_tables/house_data.txt:284 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:88 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:90

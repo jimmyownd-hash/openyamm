@@ -1211,7 +1211,7 @@ void GameplayPartyOverlayInputController::handleUtilitySpellOverlayInput(
                     if (beacon.has_value())
                     {
                         const std::string locationName =
-                            beacon->locationName.empty() ? beacon->mapName : beacon->locationName;
+                            beacon->locationName.empty() ? beacon->mapName : Engine::localize(beacon->locationName);
                         context.setStatusBarHoverText(Engine::tr("Recall to {location}", {{"location", locationName}}));
                     }
                 }
@@ -1219,14 +1219,14 @@ void GameplayPartyOverlayInputController::handleUtilitySpellOverlayInput(
                 {
                     const std::string currentLocationName =
                         context.worldRuntime() != nullptr
-                            ? context.resolveMapLocationName(context.worldRuntime()->mapName())
+                            ? Engine::localize(context.resolveMapLocationName(context.worldRuntime()->mapName()))
                             : Engine::tr("current location");
                     const std::optional<LloydBeacon> &beacon = pCaster->lloydsBeacons[hoveredTarget.index];
 
                     if (beacon.has_value())
                     {
                         const std::string locationName =
-                            beacon->locationName.empty() ? beacon->mapName : beacon->locationName;
+                            beacon->locationName.empty() ? beacon->mapName : Engine::localize(beacon->locationName);
                         context.setStatusBarHoverText(
                             Engine::tr("Set {location} over {previous}",
                                 {{"location", currentLocationName}, {"previous", locationName}}));

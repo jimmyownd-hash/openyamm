@@ -511,9 +511,9 @@ end
 
 local function signalText()
     if isSet(data().qbits.cleansed) then
-        return "The second signal is clear now: a frozen moon, further out on the web."
+        return tr("The second signal is clear now: a frozen moon, further out on the web.")
     end
-    return "A second signal answers on the web. It is too faint to follow while this hive lives."
+    return tr("A second signal answers on the web. It is too faint to follow while this hive lives.")
 end
 
 -- What the story finished stays gone (DECISIONS H-79, lane V-Q) ----------------------------------------------------

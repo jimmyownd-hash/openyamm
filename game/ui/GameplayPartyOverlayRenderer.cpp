@@ -5604,7 +5604,9 @@ void GameplayPartyOverlayRenderer::renderUtilitySpellOverlay(GameplayScreenRunti
                 continue;
             }
 
-            const std::string locationName = pBeacon->locationName.empty() ? pBeacon->mapName : pBeacon->locationName;
+            // Saved in English, as every stored text: shown in the language's words, as the beacon's page shows it.
+            const std::string locationName =
+                pBeacon->locationName.empty() ? pBeacon->mapName : Engine::localize(pBeacon->locationName);
             renderLabel(
                 locationName,
                 slotRect->x - 10.0f * slotRect->scale,

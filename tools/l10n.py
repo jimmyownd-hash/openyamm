@@ -815,8 +815,39 @@ def extract_world_tables(template):
                             template.add(world.name, value.strip(), f"{relative(path)}:{line}")
 
 
+def extract_news_topics(template):
+    """npc_news.txt's third column is a developer note on most rows, but on the rows news_topics_profession.txt names as
+    a day's topic it is the topic's title, which a talk shows as its button (EventDialogContent): those titles only."""
+    tables = ENGINE / "data_tables"
+    professions, news = tables / "news_topics_profession.txt", tables / "npc_news.txt"
+    if not professions.is_file() or not news.is_file():
+        return
+    topics = set()
+    for _, row in parse_table(read_text(professions))[1:]:
+        topics.update(int(cell) for cell in row[2::2] if cell.strip().isdigit())
+    for line, row in merge_continuations(news.name, parse_table(read_text(news)))[1:]:
+        if len(row) > 2 and row[0].strip().isdigit() and int(row[0]) in topics:
+            title = row[2].strip("\r").strip()
+            if is_text(title):
+                template.add("engine", title, f"{relative(news)}:{line}")
+
+
+def extract_voice_names(template):
+    """The named voice sets (MM9's personalities: "Assertive") by character_voices.txt's Name row, which the party
+    creation shows in the context "voice" (NewGameScreen::voiceLabel)."""
+    path = ENGINE / "data_tables" / "character_voices.txt"
+    if not path.is_file():
+        return
+    for line, row in parse_table(read_text(path)):
+        if row and row[0].strip() == "Name":
+            for name in dict.fromkeys(cell.strip() for cell in row[1:] if cell.strip()):
+                template.add("engine", name, f"{relative(path)}:{line}", context="voice")
+
+
 def extract_tables(template):
     extract_world_tables(template)
+    extract_news_topics(template)
+    extract_voice_names(template)
     for name, (skip, columns) in TABLE_TEXT_COLUMNS.items():
         path = ENGINE / "data_tables" / name
         if path.is_file():

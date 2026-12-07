@@ -33,6 +33,23 @@ constexpr std::array<std::pair<std::string_view, SpeechId>, 3> VoiceLines = {{
     {Engine::trNoop("Hello"), SpeechId::HelloDay},
     {Engine::trNoop("Yes"), SpeechId::Yes},
 }};
+// A race as the sheet names it: character_selection.yml names races by identifier ("DarkElf"), the race tables and the
+// language packs by name ("Dark Elf"); Lizardfolk has no race table row of its own.
+std::string raceDisplayName(const std::string &race)
+{
+    if (race == "DarkElf")
+    {
+        return Engine::localizeKnown("Dark Elf");
+    }
+
+    if (race == "Lizardfolk")
+    {
+        return Engine::tr("Lizardfolk");
+    }
+
+    return Engine::localizeKnown(race);
+}
+
 // How long the pointer rests on a skill before its card opens (the right button opens it at once).
 constexpr float SkillCardDelaySeconds = 0.35f;
 
@@ -466,7 +483,7 @@ void NewGameScreen::drawCreationRoster(bool input)
         const CharacterDollEntry *pEntry = characterEntryForState(state);
         const bool female = pEntry != nullptr && pEntry->defaultSex == 1;
         sheetText({textX, card.y + 60 * u, card.x + card.width - textX - 6 * u, 18 * u},
-                  Engine::localizeKnown(candidateForState(state).raceName) + " · "
+                  raceDisplayName(candidateForState(state).raceName) + " · "
                       + (female ? Engine::tr("female") : Engine::tr("male")),
                   "menu_lucida", 13, RaceText);
 
@@ -745,7 +762,7 @@ void NewGameScreen::drawCreationAttributes(bool input)
                 m_help.anchor = name;
                 m_help.lines.emplace_back(
                     Engine::tr("{race}: {base}, {trend}, max {maximum}",
-                               {{"race", Engine::localizeKnown(selectedCandidate().raceName)},
+                               {{"race", raceDisplayName(selectedCandidate().raceName)},
                                 {"base", lines[index].base}, {"trend", raceStatTrendText(lines[index])},
                                 {"maximum", lines[index].maximum}}),
                     GameplayUiSkin::Low);
@@ -768,7 +785,7 @@ void NewGameScreen::drawCreationRaceCard(bool input)
     const Character character = buildCharacter();
     const std::string raceName = m_pGameData->mergedCharacterSelectionTable().raceNameForId(character.raceId).value_or(
         selectedCandidate().raceName);
-    sheetText({card.x + 12 * u, card.y + 4 * u, card.width - 24 * u, 32 * u}, Engine::localizeKnown(raceName),
+    sheetText({card.x + 12 * u, card.y + 4 * u, card.width - 24 * u, 32 * u}, raceDisplayName(raceName),
               "fondamento", 26,
               0xffb7e7d9u);
     const std::vector<RaceCardLine> lines =
@@ -1088,7 +1105,7 @@ void NewGameScreen::drawCreationSkills(bool input, float deltaSeconds)
 
         if (tagWidth > 0)
         {
-            const std::string tag = firstLetters(Engine::localizeKnown(selectedCandidate().raceName), 3);
+            const std::string tag = firstLetters(raceDisplayName(selectedCandidate().raceName), 3);
             const float tagX = std::min(nameX + sheetTextWidth(name, "menu_arrus", fontSize) + 5 * u,
                                         row.x + row.width - tagWidth);
             const Rect tagRect{tagX, row.y + row.height / 2 - 8 * u, 33 * u, 16 * u};
@@ -1738,7 +1755,7 @@ void NewGameScreen::drawPortraitPicker()
 
         // The race header: its attribute trends and skill rules.
         const CreationCandidate &first = candidateAt(members.front());
-        const std::string raceName = Engine::localizeKnown(first.raceName);
+        const std::string raceName = raceDisplayName(first.raceName);
         sheetText({viewport.x, y, 200 * u, 34 * u}, raceName, "fondamento", 24, 0xffa8d1e6u);
         float x = viewport.x + sheetTextWidth(raceName, "fondamento", 24) + 14 * u;
         CreationState probe = {};
@@ -2091,7 +2108,7 @@ void NewGameScreen::drawClassPicker()
     const CreationCandidate &candidate = selectedCandidate();
     const std::vector<uint32_t> &classIds = candidate.availableClassIds;
     sheetText(sheetRect(X + 310, Y + 38, 700, 34),
-              upperCase(Engine::localizeKnown(candidate.raceName) + " · "
+              upperCase(raceDisplayName(candidate.raceName) + " · "
                         + Engine::tr("{count} classes · the table shows this race", {{"count", classIds.size()}})),
               "menu_lucida", 12, CaptionText);
 
@@ -2230,7 +2247,7 @@ void NewGameScreen::drawMasteryTablePopup()
     }
 
     sheetText(sheetRect(X + 330, Y + 38, 900, 34),
-              upperCase(Engine::localizeKnown(selectedCandidate().raceName) + " · "
+              upperCase(raceDisplayName(selectedCandidate().raceName) + " · "
                         + Engine::localize(displayClassName(selectedClassName())) + " · "
                         + Engine::tr("starting class and its promotions, shaded where a promotion adds rank")),
               "menu_lucida", 12, CaptionText);
