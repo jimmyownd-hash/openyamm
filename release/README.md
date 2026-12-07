@@ -27,5 +27,5 @@
 ## 2. 存档修改器
 `OpenYAMM-save-editor-3.10-zh.html`：用浏览器打开即可，适配 3.10（含 Xeen 新物品）。**修改前请务必备份存档。**
 
-## 3. 魔法门 OpenYAMM 百科全书
-`OpenYAMM-encyclopedia-zh-4_5.zip`：解压后用浏览器打开里面的 html（体积较大，加载需要几秒）。
+## 3. 魔法门 OpenYAMM 百科全书（1.0）
+`OpenYAMM-encyclopedia-zh-1_0.zip`：解压后用浏览器打开里面的 html（体积较大，加载需要几秒）。
