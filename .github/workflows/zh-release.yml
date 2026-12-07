@@ -14,18 +14,18 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: stage-windows-x64
-          run-id: 47876477687
+          run-id: 47894940834
           github-token: ${{ github.token }}
           path: win
       - name: Package
         run: |
-          (cd win && zip -r -9 ../OpenYAMM-3.11-gamepad-fix-windows.zip .)
-          { cat release/README.md; echo; echo 'zip contents / 压缩包内容:'; echo '```'; unzip -Z1 OpenYAMM-3.11-gamepad-fix-windows.zip | grep -v '/$' | grep -v shaders | head -60; echo '```'; } > notes.md
+          (cd win && zip -r -9 ../OpenYAMM-3.11-gamepad-dpad-windows.zip .)
+          { cat release/README.md; echo; echo 'zip contents / 压缩包内容:'; echo '```'; unzip -Z1 OpenYAMM-3.11-gamepad-dpad-windows.zip | grep -v '/$' | grep -v shaders | head -60; echo '```'; } > notes.md
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release delete gamepad-3.10-zh --yes --cleanup-tag || true
           gh release create gamepad-3.10-zh --target "$GITHUB_SHA" \
-            --title "OpenYAMM 3.11: gamepad fix + save editor + encyclopedia | 手柄修复版 + 存档修改器 + 百科全书" --notes-file notes.md \
-            OpenYAMM-3.11-gamepad-fix-windows.zip release/*.html release/*.zip
+            --title "OpenYAMM 3.11: gamepad build + save editor + encyclopedia | 手柄增强版 + 存档修改器 + 百科全书" --notes-file notes.md \
+            OpenYAMM-3.11-gamepad-dpad-windows.zip release/*.html release/*.zip
