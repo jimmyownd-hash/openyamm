@@ -1624,7 +1624,7 @@ msgstr "宗师：{list}"
 
 # imported from packs (base v1.21)
 msgid "GOBLIN"
-msgstr "地精"
+msgstr "大耳怪"
 
 # imported from packs (base v1.21)
 msgid "Game Saved! {rest}"

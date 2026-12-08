@@ -6307,7 +6307,7 @@ msgstr "在土拉立安森林的翡翠旅馆赢得了亚克曼纸牌对局。"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/award_display_aliases.txt:37
 msgid "Won Arcomage at The Snobbish Goblin in Deyja."
-msgstr "在德雅的傲慢地精赢得了亚克曼纸牌对局。"
+msgstr "在德雅的傲慢大耳怪赢得了亚克曼纸牌对局。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/award_display_aliases.txt:38
@@ -7175,7 +7175,7 @@ msgstr ""
 "\n"
 "“我们得想办法把隧道里的水排掉，”%31说道，“说不定还有一些牛头人活了下来，被困在里面。”\n"
 "\n"
-"进入被淹没的通道后，队伍发现，只要打开牛头人防御工事中的水密攻城门，就能把洪水排到城市的下层去。尽管冒险者们一路上不断遭到充满敌意的崔顿人袭击，却始终没有停下手中的工作。快要完成时，他们在极深处找到了一条逃生隧道，借此可以将整个巢穴的积水全部排干。随着水位退去，上百名牛头人欢欣的呼声回荡开来。他们已被困了许多天，如今终于重获自由。\n"
+"进入被淹没的通道后，队伍发现，只要打开牛头人防御工事中的水密攻城门，就能把洪水排到城市的下层去。尽管冒险者们一路上不断遭到充满敌意的特里同人袭击，却始终没有停下手中的工作。快要完成时，他们在极深处找到了一条逃生隧道，借此可以将整个巢穴的积水全部排干。随着水位退去，上百名牛头人欢欣的呼声回荡开来。他们已被困了许多天，如今终于重获自由。\n"
 "\n"
 "牛头人的族长马苏尔亲自向%31道谢：“你把我的子民从缓慢而悲惨的死亡中拯救了出来，我们将永远感激你。我们很乐意加入你的联盟。”"
 
@@ -7534,9 +7534,9 @@ msgstr ""
 "\n"
 "“是的，我亲眼看见了火湖的形成，但我不能跟你们走。我必须留在这里照顾我的父亲，他因为我弟弟维尔拜死后不得安息而悲痛成疾。维尔拜死在了火里，这已经够糟糕的了。更糟的是，我们一直没能把他的遗骸安葬进家族墓穴。我父亲深受煎熬，因为他相信，除非维尔拜的遗体得到妥善安葬，否则他永远无法安息。”\n"
 "\n"
-"听到这里，%31主动提出将维尔拜的遗体送进墓穴，条件是欧瓦都随后要同意去见卢德林。“当然可以，”巨魔说着，递给%31一小瓶骨灰，“这就是可怜的维尔拜仅剩的东西了。墓穴就在村子外面。完成之后回到这里，我就跟你们走。哦，顺便说一句，墓穴里现在到处都是哥魔——那种会投掷爆炸火球的恶魔。”\n"
+"听到这里，%31主动提出将维尔拜的遗体送进墓穴，条件是欧瓦都随后要同意去见卢德林。“当然可以，”巨魔说着，递给%31一小瓶骨灰，“这就是可怜的维尔拜仅剩的东西了。墓穴就在村子外面。完成之后回到这里，我就跟你们走。哦，顺便说一句，墓穴里现在到处都是歌革——那种会投掷爆炸火球的恶魔。”\n"
 "\n"
-"于是，比说的还快，%31和同伴们就已经身处迷宫般的巨魔村庄墓穴之中。一名队员恰如其分地形容道：“要不是被一群一心想要我们命的疯狂恶魔围攻，这里倒真是个神圣又安宁的地方。”众人以坚定的决心击退了哥魔，一路杀到了弹指家族的墓室。他们把维尔拜那点仅存的遗骸留在那里，然后回到了欧瓦都身边。\n"
+"于是，比说的还快，%31和同伴们就已经身处迷宫般的巨魔村庄墓穴之中。一名队员恰如其分地形容道：“要不是被一群一心想要我们命的疯狂恶魔围攻，这里倒真是个神圣又安宁的地方。”众人以坚定的决心击退了歌革，一路杀到了弹指家族的墓室。他们把维尔拜那点仅存的遗骸留在那里，然后回到了欧瓦都身边。\n"
 "\n"
 "“现在我可以跟你们走了，”心满意足的欧瓦都说，“瞧，我父亲已经好起来了，能够照顾自己了。”果然，那位白发苍苍的老巨魔显然正在康复，正坐在小屋粗糙的桌边，自己舀着汤喝。“我们去阿尔瓦吧，我很乐意向公会报告。”"
 
@@ -24454,7 +24454,7 @@ msgstr "萨满光明之杖"
 #: assets_dev/engine/data_tables/items.txt:163 assets_dev/engine/data_tables/items.txt:164
 msgid ""
 "Something rattles ominously within the gog skull topping this wand - product of Ogre mage magic. To use it, you must equip it like a weapon."
-msgstr "在这柄魔杖顶端的哥魔骷髅中似乎有什么东西在不停的跃动：这是食人妖法师魔法的结晶。要使用这柄魔杖，您必须将它像是武器一样的装备起来。"
+msgstr "在这柄魔杖顶端的歌革骷髅中似乎有什么东西在不停的跃动：这是食人妖法师魔法的结晶。要使用这柄魔杖，您必须将它像是武器一样的装备起来。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/items.txt:1606
@@ -26941,12 +26941,12 @@ msgstr ""
 #: assets_dev/engine/data_tables/items.txt:205
 msgid ""
 "An ingredient with alchemical properties, gog blood can be used to mix red potions. (To use, pick it up and right-click over an empty potion bottle.)"
-msgstr "这是种拥有独特魔力的魔法药材。哥魔血可以用来制造红色药剂。（要制造药剂，请拿起草药/试剂，然后右键单击一空药剂瓶）"
+msgstr "这是种拥有独特魔力的魔法药材。歌革血可以用来制造红色药剂。（要制造药剂，请拿起草药/试剂，然后右键单击一空药剂瓶）"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/items.txt:205
 msgid "Phial of Gog Blood"
-msgstr "哥魔血"
+msgstr "歌革血"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/items.txt:2050
@@ -30495,7 +30495,7 @@ msgstr "灵魂断碎矛"
 msgid ""
 "(Water Breathing, +70 Water Resistance, -70 Fire Resistance) The Trident of Rulership was never meant to be on dry land, yet when the once mighty, ocean to ocean, Triton empire collapsed, many of its greatest artifacts including those of its royal treasure were looted and made their way to the surface."
 msgstr ""
-"（水中呼吸效果，水系抗性+70，火系抗性-70）统治三叉戟本来就不是为了在陆地上使用的。但是当统治七海的崔顿帝国崩溃之后，许多他们所制造的宝物，包括了皇家宝库内的神兵利器通通都流通到市面上供人采买。"
+"（水中呼吸效果，水系抗性+70，火系抗性-70）统治三叉戟本来就不是为了在陆地上使用的。但是当统治七海的特里同帝国崩溃之后，许多他们所制造的宝物，包括了皇家宝库内的神兵利器通通都流通到市面上供人采买。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/items.txt:531
@@ -30965,7 +30965,7 @@ msgstr ""
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/items.txt:58
 msgid "Triton Trident"
-msgstr "崔顿三叉戟"
+msgstr "特里同三叉戟"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/items.txt:580
@@ -35802,17 +35802,17 @@ msgstr "半人马战将"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:107
 msgid "Efreeti Soldier"
-msgstr "伊佛瑞士兵"
+msgstr "火精灵士兵"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:108
 msgid "Efreeti Knight"
-msgstr "伊佛瑞骑士"
+msgstr "火精灵骑士"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:109
 msgid "Efreeti Lord"
-msgstr "伊佛瑞大王"
+msgstr "火精灵领主"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:11
@@ -35916,12 +35916,12 @@ msgstr "双角龙"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:126 assets_dev/engine/data_tables/monster_data.txt:429
 msgid "Horned Wyvern"
-msgstr "有角双足翼龙"
+msgstr "有角双角龙"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:127 assets_dev/engine/data_tables/monster_data.txt:430
 msgid "Ancient Wyvern"
-msgstr "古双足翼龙"
+msgstr "远古双角龙"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:128
@@ -35976,17 +35976,17 @@ msgstr "巨型火凤凰"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:137
 msgid "Triton"
-msgstr "崔顿人"
+msgstr "特里同人"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:138
 msgid "Triton Warrior"
-msgstr "崔顿战士"
+msgstr "特里同战士"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:139
 msgid "Triton Crusader"
-msgstr "崔顿十字军"
+msgstr "特里同十字军"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:14
@@ -36101,17 +36101,17 @@ msgstr "魔碎车"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:164
 msgid "Smoke Gog"
-msgstr "烟哥魔"
+msgstr "烟歌革"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:165
 msgid "Ember Gog"
-msgstr "烬哥魔"
+msgstr "烬歌革"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:166
 msgid "Fire Gog"
-msgstr "火哥魔"
+msgstr "火歌革"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:167
@@ -36464,17 +36464,17 @@ msgstr "烈火精灵"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:245
 msgid "Lesser Light Elemental"
-msgstr "低级光元素"
+msgstr "次级光元素"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:246
 msgid "Light Elemental"
-msgstr "中级光元素"
+msgstr "光元素"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:247
 msgid "Greater Light Elemental"
-msgstr "光元素"
+msgstr "高等光元素"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:248
@@ -36599,7 +36599,7 @@ msgstr "鬼魂"
 # imported from terms.engine.po
 #: assets_dev/engine/data_tables/english/Global.txt:109 assets_dev/engine/data_tables/monster_data.txt:275 assets_dev/engine/data_tables/monster_data.txt:554
 msgid "Goblin"
-msgstr "地精"
+msgstr "大耳怪"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:276
@@ -36614,32 +36614,32 @@ msgstr "大耳怪王"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:278
 msgid "Gogling"
-msgstr "小哥魔"
+msgstr "小歌革"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:279
 msgid "Gog"
-msgstr "哥魔"
+msgstr "歌革"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:280
 msgid "Magog"
-msgstr "马哥魔"
+msgstr "玛各"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:281
 msgid "Bronze Golem"
-msgstr "黄铜人"
+msgstr "青铜魔像"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:282
 msgid "Brass Golem"
-msgstr "青铜人"
+msgstr "黄铜魔像"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:283
 msgid "Gold Golem"
-msgstr "金人"
+msgstr "金魔像"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:284
@@ -36679,17 +36679,17 @@ msgstr "黑暗精灵战士"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:290
 msgid "Fire Hydra"
-msgstr "烈火九头怪"
+msgstr "烈火九头蛇"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:291
 msgid "Air Hydra"
-msgstr "暴风九头怪"
+msgstr "暴风九头蛇"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:292
 msgid "Chaos Hydra"
-msgstr "终级九头怪"
+msgstr "终级九头蛇"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:294 assets_dev/engine/data_tables/monster_data.txt:574
@@ -37511,12 +37511,12 @@ msgstr "火亚龙"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:513
 msgid "Frost Drake"
-msgstr "冰霜杜雷克"
+msgstr "冰霜亚龙"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:514
 msgid "Energy Drake"
-msgstr "能量杜雷克"
+msgstr "能量亚龙"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:515
@@ -37696,17 +37696,17 @@ msgstr "鹰身女魔"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:563
 msgid "Hydra"
-msgstr "海蛇怪"
+msgstr "九头蛇"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:564
 msgid "Venomous Hydra"
-msgstr "剧毒海蛇怪"
+msgstr "剧毒九头蛇"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:565
 msgid "Colossal Hydra"
-msgstr "巨型海蛇怪"
+msgstr "巨型九头蛇"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:566
@@ -66143,7 +66143,7 @@ msgstr ""
 #: assets_dev/engine/data_tables/npc_topic_text.txt:6005
 msgid ""
 "Acquire 5 Will’o’Wisp Hearts, 5 Wolf Eyes, 3 Phoenix Feathers, a vial of troll Blood, a vial of Gog Blood, 2 Dragon’s Eyes, and a Focal Ring to bring back the lost heroes."
-msgstr "获取5个鬼火之心，5颗狼之眼，3根凤凰羽，1个巨魔血瓶，1瓶哥魔血，2颗龙之眼，还有1枚焦点戒指，来带回失落的英雄们。"
+msgstr "获取5个鬼火之心，5颗狼之眼，3根凤凰羽，1个巨魔血瓶，1瓶歌革血，2颗龙之眼，还有1枚焦点戒指，来带回失落的英雄们。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:6006
@@ -85391,7 +85391,7 @@ msgid ""
 "I would come with you, If it were not for my father. So deep is his mourning for my brother, Vilebite, that he cannot care for himself.My father believes that Vilebite's soul cannot rest until his remains are at rest in the village tomb. Unfortunately, Gogs infested the tomb when the lake of fire appeared.Here! Take my brother's ashes. I'm sure my father's grief will lessen if they are placed in the tomb. Do this for me and I will travel with you to Alvar."
 msgstr ""
 "如果不是因为我的父亲，我会愿意和你一起去的。他因为我的兄弟维尔拜而太过悲伤，没有办法照顾自己。\n"
-" 我的父亲相信在维尔拜的尸骨安葬在村庄的墓穴中以前，他的灵魂没有办法安息。很不幸地，当火湖出现的时候，哥魔立刻就占据了我们的墓穴。\n"
+" 我的父亲相信在维尔拜的尸骨安葬在村庄的墓穴中以前，他的灵魂没有办法安息。很不幸地，当火湖出现的时候，歌革立刻就占据了我们的墓穴。\n"
 " 来！这是我兄弟的骨灰。如果它们能够被安放在墓穴中，我相信我的父亲会好过一些。替我完成这个任务，我就愿意和你一起前往阿尔瓦。"
 
 # imported from packs (base v1.21)
