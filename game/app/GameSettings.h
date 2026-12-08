@@ -211,6 +211,8 @@ struct GameSettings
         int lookSpeed = 50;
         int pointerSpeed = 50;
         bool invertLookY = false;
+        // The pad shakes when the party is hurt.
+        bool rumble = true;
         // Of the sticks' travel, 5..50 %.
         int deadZone = 20;
         // Whose button names the menus show: "auto" (the connected pad's), "xbox", "playstation", "nintendo".
