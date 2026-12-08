@@ -50,8 +50,7 @@ jobs:
             /tools/cook_model_textures_main.cpp
             /tools/CookModelGeometry.cpp
             /tools/CookModelGeometry.h
-            /tools/cook_ui_textures.py
-            /tools/cook_surface_textures.py
+            /tools/*.py
             /ui_skin/
             /ui_skin_cooked/
 
