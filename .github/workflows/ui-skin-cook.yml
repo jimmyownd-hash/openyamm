@@ -67,7 +67,7 @@ jobs:
             libwayland-dev libwayland-bin wayland-protocols libdecor-0-dev libegl-dev libgl-dev libgles-dev \
             libdrm-dev libgbm-dev libasound2-dev libpulse-dev libpipewire-0.3-dev libdbus-1-dev libudev-dev \
             libusb-1.0-0-dev libibus-1.0-dev
-          pip install pyyaml pillow numpy
+          pip install pyyaml pillow numpy scipy
 
       - name: Build the cooker
         run: |
