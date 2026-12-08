@@ -515,7 +515,7 @@ msgid ""
 "And I won't be crying in my beer if you kill a lot of those monsters while you're at it.\n"
 "They took my keep!"
 msgstr ""
-"20 年前，我在铁拳城堡举行的一年一度的弓箭手比武大会中赢得了冠军，因此我被授权负责弓箭手至战斗法师，以及战斗法师至神箭手的升职。如果你们能帮我个小忙，我将把你们中的弓箭手升级为战斗法师。我需要钥匙，进入建于恩洛斯各主要居民点附近的老龙塔，射杀飞行怪兽。我们只射怪兽，而不射空中的其他飞行物。因为此计划甚得人心，你们中非弓箭手者将被授予荣誉战斗法师职位。钥匙就在我的领土南面入口附近的旧堡垒里，前些年食人妖和同伙从我这里把钥匙抢走了。你去把钥匙夺回来，我会奖励你的。你在那里对付这些怪兽不必心慈手软，他们抢走了我的哨所，罪有应得。"
+"20 年前，我在铁拳城堡举行的一年一度的弓箭手比武大会中赢得了冠军，因此我被授权负责弓箭手至战斗法师，以及战斗法师至神箭手的升职。如果你们能帮我个小忙，我将把你们中的弓箭手升级为战斗法师。我需要钥匙，进入建于恩洛斯各主要居民点附近的老龙塔，射杀飞行怪兽。我们只射怪兽，而不射空中的其他飞行物。因为此计划甚得人心，你们中非弓箭手者将被授予荣誉战斗法师职位。钥匙就在我的领土南面入口附近的旧堡垒里，前些年食人魔和同伙从我这里把钥匙抢走了。你去把钥匙夺回来，我会奖励你的。你在那里对付这些怪兽不必心慈手软，他们抢走了我的哨所，罪有应得。"
 
 # imported from packs (base v1.21)
 msgid "3 pts"
@@ -3383,11 +3383,11 @@ msgstr "食人魔劫掠要塞"
 
 # imported from packs (base v1.21)
 msgid "Ogres in Ravage Roaming by Zog's fort"
-msgstr "残破镇索格要塞旁的食人妖"
+msgstr "残破镇索格要塞旁的食人魔"
 
 # imported from packs (base v1.21)
 msgid "Ogres in Ravage Roaming by boat dock"
-msgstr "残破镇船坞旁的食人妖"
+msgstr "残破镇船坞旁的食人魔"
 
 # imported from packs (base v1.21)
 msgid ""
@@ -4097,7 +4097,7 @@ msgid ""
 "That's when we first had word of the fortress they were constructing to the southwest of here.\n"
 "Since the fortress was completed the roads to the south and west have not been safe."
 msgstr ""
-"曾经有几名战士成群结队地准备对付那些在渡鸦海滨道路附近兴建要塞的食人妖。这是我们第一次听说他们在西南方建造的要塞。从要塞完成之后，往西和往南的道路就都变得不安全了。"
+"曾经有几名战士成群结队地准备对付那些在渡鸦海滨道路附近兴建要塞的食人魔。这是我们第一次听说他们在西南方建造的要塞。从要塞完成之后，往西和往南的道路就都变得不安全了。"
 
 # imported from packs (base v1.21)
 msgid ""

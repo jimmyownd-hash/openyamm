@@ -5053,7 +5053,7 @@ msgstr "将达德洛斯的信交给爱德加·费尔蒙。"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/autonote.txt:496 assets_dev/engine/data_tables/english/award_display_aliases.txt:5
 msgid "Placed Vilebite's ashes in the Troll Tomb."
-msgstr "将维尔拜的骨灰放到食人妖墓穴中。"
+msgstr "将维尔拜的骨灰放到食人魔墓穴中。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/autonote.txt:497 assets_dev/engine/data_tables/english/award_display_aliases.txt:6
@@ -5089,7 +5089,7 @@ msgstr "将御火药剂带到铁锈村南边的房子。"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/autonote.txt:501 assets_dev/engine/data_tables/english/award_display_aliases.txt:10
 msgid "Killed all of the Ogres in the Alvar region."
-msgstr "杀死阿尔瓦地区所有的食人妖。"
+msgstr "杀死阿尔瓦地区所有的食人魔。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/autonote.txt:502 assets_dev/engine/data_tables/english/award_display_aliases.txt:11
@@ -5197,7 +5197,7 @@ msgstr "速度药剂（白色）= 橙色药剂 + 红橙相间药剂"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/autonote.txt:520 assets_dev/engine/data_tables/english/award_display_aliases.txt:29
 msgid "Rescued Irabelle Hunter from the Ogre Fortress in Alvar."
-msgstr "从阿尔瓦的食人妖要塞救出伊拉贝尔·韩特。"
+msgstr "从阿尔瓦的食人魔要塞救出伊拉贝尔·韩特。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/autonote.txt:521 assets_dev/engine/data_tables/english/award_display_aliases.txt:30
@@ -5895,7 +5895,7 @@ msgstr "在雷格那的海盗休息站酒店赢得了魔幻牌的比赛。"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/autonote.txt:661 assets_dev/engine/data_tables/english/awards.txt:74
 msgid "Won Arcomage at The Dancing Ogre in Ravenshore."
-msgstr "在渡鸦海滨的跳舞食人妖酒店赢得了魔幻牌的比赛。"
+msgstr "在渡鸦海滨的跳舞食人魔酒店赢得了魔幻牌的比赛。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/autonote.txt:662 assets_dev/engine/data_tables/english/awards.txt:75
@@ -7452,7 +7452,7 @@ msgstr ""
 "\n"
 "尽管毁灭者造成了如此巨大的浩劫，但贾丹姆的人们只见过他一次。那是一个晴朗的冬日，毁灭者怀着无人知晓的目的，走进了港口城市渡鸦海滨。也许你们知道，渡鸦海滨是贾丹姆少有的能够包容外来者的城镇之一，但一个看上去颇为富有、却又无人护送的男子出现在街头，还是引起了当地劫匪和扒手的注意。然而，他们的贪婪很快就变成了恐惧——一个接一个心怀不轨地靠近他的人，都被无形的力量甩了出去，而毁灭者依旧不慌不忙地朝城镇广场走去。\n"
 "\n"
-"这一幕自然引人注目。很快，巨魔、食人妖、黑暗精灵以及其他镇民纷纷从屋子和店铺里涌出来，（远远地）跟在这位沉默而对周遭毫不在意的陌生人身后。当他走到广场时，那里已经聚集了一大群人——这对他们而言是一场悲剧，因为许多人被他释放出的宇宙之力撕成碎片，或是受了伤。毁灭者用权杖敲击地面，巨大的水晶从地下拔地而起。那些没有被大地崩裂所击倒的人，也被水晶形成时迸发出的火焰和气浪吹飞。水晶逐渐汇聚成一座发光的巨大钻石建筑，在毁灭者四周成形，很快便将他的身影完全遮住了。\n"
+"这一幕自然引人注目。很快，巨魔、食人魔、黑暗精灵以及其他镇民纷纷从屋子和店铺里涌出来，（远远地）跟在这位沉默而对周遭毫不在意的陌生人身后。当他走到广场时，那里已经聚集了一大群人——这对他们而言是一场悲剧，因为许多人被他释放出的宇宙之力撕成碎片，或是受了伤。毁灭者用权杖敲击地面，巨大的水晶从地下拔地而起。那些没有被大地崩裂所击倒的人，也被水晶形成时迸发出的火焰和气浪吹飞。水晶逐渐汇聚成一座发光的巨大钻石建筑，在毁灭者四周成形，很快便将他的身影完全遮住了。\n"
 "\n"
 "毁灭者消失了。说真的，要不是那座水晶建筑实实在在地矗立在那里，这一切简直就像是一场梦——它是如此巨大，让周围城镇广场上的店铺和房屋都相形见绌。\n"
 "\n"
@@ -7596,7 +7596,7 @@ msgstr ""
 "\n"
 "“我们不敢直接攻击他们，”龙王回答，“他们手里扣着一枚龙蛋作人质，那是我的孩子，里面是尚未出生的王子，有朝一日他将继承我的王位。如果那枚龙蛋不在他们手中，我就可以帮助你们；在那之前，我无能为力。”\n"
 "\n"
-"%31该怎么做已经很清楚了。%33带着队伍出发去寻找龙王的蛋。经过一番调查，他们发现龙蛋根本不在猎龙人手里！事实上，猎龙人早已把龙蛋卖给了荒湮回廊的食人妖酋长——豺狼索格。\n"
+"%31该怎么做已经很清楚了。%33带着队伍出发去寻找龙王的蛋。经过一番调查，他们发现龙蛋根本不在猎龙人手里！事实上，猎龙人早已把龙蛋卖给了荒湮回廊的食人魔酋长——豺狼索格。\n"
 "\n"
 "于是，冒险的舞台转移到了索格位于荒原的要塞。%31和同伴们拔出武器，冲向要塞大门。凭借力量与勇气，他们击败了守卫，杀进了索格的城堡。找到龙蛋后，他们成功脱身，回到绞刑峡谷，把蛋交还给了龙王。为表感激，龙王同意加入联盟。"
 
@@ -9611,7 +9611,7 @@ msgstr "将消息报告至阿尔瓦商人公会会长巴斯沉·卢德林"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/quests.txt:120
 msgid "Rescue Arion Hunter's daughter from Ogre Fortress in Alvar."
-msgstr "将艾瑞安·韩特的女儿从阿尔瓦的食人妖要塞中救出。"
+msgstr "将艾瑞安·韩特的女儿从阿尔瓦的食人魔要塞中救出。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/quests.txt:122
@@ -9670,7 +9670,7 @@ msgstr "替渡鸦海滨的拉西亚斯找到名为日蚀的盾牌。"
 #: assets_dev/engine/data_tables/english/quests.txt:130
 msgid ""
 "Kill all Ogres in the Alvar canyon area and in Ogre Fortress and return to Keldon in Alvar."
-msgstr "杀死阿尔瓦峡谷地区和食人妖要塞中的所有食人妖，然后回到阿尔瓦找凯尔顿。"
+msgstr "杀死阿尔瓦峡谷地区和食人魔要塞中的所有食人魔，然后回到阿尔瓦找凯尔顿。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/quests.txt:133
@@ -10380,7 +10380,7 @@ msgstr "去伊拉西亚把帕尔森的羽毛笔交给诺伯特·西拉丝。"
 #: assets_dev/engine/data_tables/english/quests.txt:69
 msgid ""
 "Find the Ancient Troll Homeland and return to Volog Sandwind in the Ironsand Desert."
-msgstr "找到食人妖古老家园，并回到铁沙漠找瓦络德·沙风解释。"
+msgstr "找到食人魔古老家园，并回到铁沙漠找瓦络德·沙风解释。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/quests.txt:692
@@ -13529,7 +13529,7 @@ msgstr "蜂巢里面传来沉闷的低哼声，让你的牙齿忍不住不停的
 #: assets_dev/engine/data_tables/english/trans.txt:64
 msgid ""
 "Ogre armies need carry no winches to their fort building sites. Their strength of arm and back is sufficient to raise the massive beams and posts."
-msgstr "食人妖的军队不需要携带任何的建筑工具。他们惊人的臂力就足以举起建造堡垒所需要的句大支柱。"
+msgstr "食人魔的军队不需要携带任何的建筑工具。他们惊人的臂力就足以举起建造堡垒所需要的句大支柱。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/trans.txt:65
@@ -15273,7 +15273,7 @@ msgstr "海盗休息站"
 # imported from terms.engine.po
 #: assets_dev/engine/data_tables/house_animations.txt:238 assets_dev/engine/data_tables/house_data.txt:239
 msgid "The Dancing Ogre"
-msgstr "跳舞食人妖"
+msgstr "跳舞食人魔"
 
 # imported from terms.engine.po
 #: assets_dev/engine/data_tables/house_animations.txt:239 assets_dev/engine/data_tables/house_data.txt:240
@@ -15888,12 +15888,12 @@ msgstr "黄蜂巢"
 # imported from terms.engine.po
 #: assets_dev/engine/data_tables/house_animations.txt:358 assets_dev/engine/data_tables/house_data.txt:359
 msgid "Ogre Raiding Fort"
-msgstr "食人妖堡垒"
+msgstr "食人魔堡垒"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/house_animations.txt:359 assets_dev/engine/data_tables/house_data.txt:360 assets_dev/engine/data_tables/map_stats.txt:27
 msgid "Troll Tomb"
-msgstr "食人妖墓穴"
+msgstr "食人魔墓穴"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/house_animations.txt:36 assets_dev/engine/data_tables/house_data.txt:37
@@ -22511,7 +22511,7 @@ msgstr "王者指环"
 msgid ""
 "(Might +150, Intellect -40, Personality -40, Speed -40) It is said that Mash was the answer to the First Ogre's prayer to the Gods for a weapon that would make it stronger than anything else.  Annoyed, the Gods cursed the First Ogre with Mash, and all Ogres have since borne the mark of that act--strong, but slow, dull, and stupid.  In any event, Mash is yours now."
 msgstr ""
-"（力量+150，智力-40，个性-40，速度-40）据说麦斯是食人妖为了追求绝对的力量而打造的，但他们的行为触怒了神，神就用麦斯杀死了这些食人妖。长久以来，许多人都讥笑它的粗重和迟钝，但没人敢怀疑它的威力。不管怎么说，它现在是你的了。"
+"（力量+150，智力-40，个性-40，速度-40）据说麦斯是食人魔为了追求绝对的力量而打造的，但他们的行为触怒了神，神就用麦斯杀死了这些食人魔。长久以来，许多人都讥笑它的粗重和迟钝，但没人敢怀疑它的威力。不管怎么说，它现在是你的了。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/items.txt:1319
@@ -24454,7 +24454,7 @@ msgstr "萨满光明之杖"
 #: assets_dev/engine/data_tables/items.txt:163 assets_dev/engine/data_tables/items.txt:164
 msgid ""
 "Something rattles ominously within the gog skull topping this wand - product of Ogre mage magic. To use it, you must equip it like a weapon."
-msgstr "在这柄魔杖顶端的歌革骷髅中似乎有什么东西在不停的跃动：这是食人妖法师魔法的结晶。要使用这柄魔杖，您必须将它像是武器一样的装备起来。"
+msgstr "在这柄魔杖顶端的歌革骷髅中似乎有什么东西在不停的跃动：这是食人魔法师魔法的结晶。要使用这柄魔杖，您必须将它像是武器一样的装备起来。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/items.txt:1606
@@ -30051,7 +30051,7 @@ msgstr "特敏那斯圣剑"
 msgid ""
 "(Endurance +40, Luck +40, Ogre Slaying) Before there was a Regnan Empire, the ancestors of the Trolls of Ironsand lived on Regna Island. With this blade and a horde of sea raiders, Hareck I ousted the Trolls and formed his pirate nation."
 msgstr ""
-"（耐力+40，运气+40，屠食人妖类属性）在雷格那帝国建立以前，铁沙漠的巨魔们居住在雷格那岛上。靠着这柄剑和一群骁勇善战的海盗，海里克一世驱逐了所有的巨魔，并且建立了他的海盗帝国。"
+"（耐力+40，运气+40，屠食人魔类属性）在雷格那帝国建立以前，铁沙漠的巨魔们居住在雷格那岛上。靠着这柄剑和一群骁勇善战的海盗，海里克一世驱逐了所有的巨魔，并且建立了他的海盗帝国。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/items.txt:506
@@ -31811,7 +31811,7 @@ msgstr "伪造凭证"
 #: assets_dev/engine/data_tables/items.txt:653
 msgid ""
 "Forged credit documents used by the ogre mage Zog to embezzle gold from Alvarian merchant customers."
-msgstr "这是食人妖法师索格伪造的金钱记录，好让它可以从阿尔瓦的商人顾客手中盗取金钱。"
+msgstr "这是食人魔法师索格伪造的金钱记录，好让它可以从阿尔瓦的商人顾客手中盗取金钱。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/items.txt:653
@@ -35516,7 +35516,7 @@ msgstr "渡鸦渡口"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/map_stats.txt:26
 msgid "Ogre Fortress"
-msgstr "食人妖要塞"
+msgstr "食人魔要塞"
 
 # imported from terms.engine.po
 #: assets_dev/engine/data_tables/map_stats.txt:30
@@ -35822,17 +35822,17 @@ msgstr "幼翼蛇"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:110
 msgid "Ogre Mage Apprentice"
-msgstr "食人妖术士"
+msgstr "食人魔术士"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:111
 msgid "Ogre Mage"
-msgstr "食人妖法师"
+msgstr "食人魔法师"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:112
 msgid "Ogre Magi"
-msgstr "食人妖智者"
+msgstr "食人魔智者"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:113
@@ -36804,17 +36804,17 @@ msgstr "食人魔农民"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:35
 msgid "Ogre Brawler"
-msgstr "食人妖格斗士"
+msgstr "食人魔格斗士"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:36
 msgid "Ogre Warrior"
-msgstr "食人妖战士"
+msgstr "食人魔战士"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:37
 msgid "Ogre Warleader"
-msgstr "食人妖战将"
+msgstr "食人魔战将"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:38
@@ -37826,12 +37826,12 @@ msgstr "腐蚀粘土怪"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:597
 msgid "Ogre Raider"
-msgstr "战斗食人妖"
+msgstr "战斗食人魔"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:598
 msgid "Ogre Chieftain"
-msgstr "食人妖首领"
+msgstr "食人魔首领"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/monster_data.txt:6
@@ -51896,7 +51896,7 @@ msgstr "如果达到一定等级，凯尔文·布莱克将传授你提高手杖�
 #: assets_dev/engine/data_tables/npc_news.txt:16
 msgid ""
 "Ogres have become more of a problem in our daily lives.  If someone were to deal with the Ogres in their fortress, maybe things would get better!"
-msgstr "食人妖已经对我们造成了相当严重的威胁。如果有人可以处理要塞里面的食人妖，也许一切会变得好一些！"
+msgstr "食人魔已经对我们造成了相当严重的威胁。如果有人可以处理要塞里面的食人魔，也许一切会变得好一些！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_news.txt:160
@@ -52792,7 +52792,7 @@ msgstr "传言在斯通城堡附近有一个阴影教的主要据点。"
 #: assets_dev/engine/data_tables/npc_news.txt:294
 msgid ""
 "The pass to the Frozen Highlands is unsafe to travel now because of the ogres and humans that took over Icewind Keep."
-msgstr "通往冰冻高原的商路变得很不安全。食人妖和强盗占领了冰风堡垒。"
+msgstr "通往冰冻高原的商路变得很不安全。食人魔和强盗占领了冰风堡垒。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_news.txt:295
@@ -52846,7 +52846,7 @@ msgstr "斯通爵士既是王国的大主教，又是地下世界的看护者。
 msgid ""
 "Icewind Keep was once Lord Stromgard's first castle, but he lost it to an attack of ogres and evil humans about a year ago.  He's moved to his second castle east of White Cap, but they say he's rather bitter about the loss and thinks only of revenge these days."
 msgstr ""
-"冰风堡垒曾是斯壮姆嘉德爵士的第一大城堡，但一年前因食人妖和歹徒的攻击，他被迫放弃该城堡，退守白帽镇以东的第二大城堡。据说他一直对城堡的失守耿耿于怀，最近正打算重整旗鼓，收回失地。"
+"冰风堡垒曾是斯壮姆嘉德爵士的第一大城堡，但一年前因食人魔和歹徒的攻击，他被迫放弃该城堡，退守白帽镇以东的第二大城堡。据说他一直对城堡的失守耿耿于怀，最近正打算重整旗鼓，收回失地。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_news.txt:302
@@ -52860,7 +52860,7 @@ msgstr ""
 msgid ""
 "White Cap is the third largest town in Enroth, and it's been suffering ever since Lord Stromgard lost Icewind Keep to the ogres last year.  The ogres keep raiding caravans trying to go through the pass.  If the caravans ever stop, it'll be the end for the town."
 msgstr ""
-"白帽镇是恩洛斯的第三大镇。自从斯壮姆嘉德爵士去年失守冰风堡垒，该镇的处境就变得非常危险。食人妖不断袭击来往于该镇的商队。如果停止了商业活动，白帽镇只有死路一条。"
+"白帽镇是恩洛斯的第三大镇。自从斯壮姆嘉德爵士去年失守冰风堡垒，该镇的处境就变得非常危险。食人魔不断袭击来往于该镇的商队。如果停止了商业活动，白帽镇只有死路一条。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_news.txt:304
@@ -52887,7 +52887,7 @@ msgstr ""
 msgid ""
 "It sure is a bad thing that those ogres have control over Icewind keep!  Some of their human allies are archers, and they like to shoot at people going through the pass.  They've been real bad for business at White Cap, believe me."
 msgstr ""
-"简直糟糕透了，食人妖竟然占领了冰风堡垒。它们的一些人类同伙是弓箭手，而且专门袭击在商路上来往的客商。并非危言耸听，他们会毁了整个白帽镇的商业活动。"
+"简直糟糕透了，食人魔竟然占领了冰风堡垒。它们的一些人类同伙是弓箭手，而且专门袭击在商路上来往的客商。并非危言耸听，他们会毁了整个白帽镇的商业活动。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_news.txt:308
@@ -57261,7 +57261,7 @@ msgstr "冰风隘口"
 #: assets_dev/engine/data_tables/npc_news.txt:773
 msgid ""
 "The pass leading to White Cap and Caste Stromgard has recently been taken by a group of ogres and greedy humans working together."
-msgstr "这个关隘可以通往白帽镇和斯壮姆嘉德城堡，但最近被一伙食人妖和强盗联手霸占了。"
+msgstr "这个关隘可以通往白帽镇和斯壮姆嘉德城堡，但最近被一伙食人魔和强盗联手霸占了。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_news.txt:774
@@ -61945,7 +61945,7 @@ msgstr "我们永远都欢迎你！我当然愿意将你们队伍中的牧师晋
 msgid ""
 "Excellent!\n"
 "Now that the Ogres are cleared from the roads and no longer inhabit the fortress, the roads to Ravenshore, Ironsand and Murmurwoods are safe again!"
-msgstr "太好了！现在道路上的食人妖都已经被消灭了，要塞中再也没有食人妖，通往渡鸦海滨、铁沙漠和低语之森的道路又再度开放了！"
+msgstr "太好了！现在道路上的食人魔都已经被消灭了，要塞中再也没有食人魔，通往渡鸦海滨、铁沙漠和低语之森的道路又再度开放了！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:204
@@ -64428,7 +64428,7 @@ msgid ""
 "The village of Rust will always be in your debt for finding the Ancient Troll Home.\n"
 "I would be honored if you would allow me to travel with you."
 msgstr ""
-"铁锈镇将永远感激你找到了食人妖古老家园。\n"
+"铁锈镇将永远感激你找到了食人魔古老家园。\n"
 "如果你允许我与你同行，我将不胜荣幸。"
 
 # imported from packs (base v1.21)
@@ -78602,7 +78602,7 @@ msgid ""
 "And I won’t be crying in my beer if you kill a lot of those monsters while you’re at it.\n"
 "They took my keep!"
 msgstr ""
-"20年前，我在铁拳城堡举行的一年一度的弓箭比试大会中赢得了冠军，因此我被授权负责弓箭手至战斗法师，以及战斗法师至神箭手的升职。如果你们能帮我个小忙，我将把你们中的弓箭手升级为战斗法师。我需要一把旧龙塔的钥匙。龙塔建在恩洛斯每个主要定居点附近，用来击落飞行生物。我认为可以将龙塔设置为只射怪兽，而不射空中的其他飞行物。这个任务我很看重，所以连你们中非弓箭手者我也会授予荣誉战斗法师头衔。钥匙就在我的领土南面入口附近的旧堡垒里，前些年食人妖和同伙从我这里把钥匙抢走了。你去把钥匙夺回来，我会奖励你的。你在那里对付这些怪兽不必心慈手软，他们抢走了我的哨所，罪有应得。"
+"20年前，我在铁拳城堡举行的一年一度的弓箭比试大会中赢得了冠军，因此我被授权负责弓箭手至战斗法师，以及战斗法师至神箭手的升职。如果你们能帮我个小忙，我将把你们中的弓箭手升级为战斗法师。我需要一把旧龙塔的钥匙。龙塔建在恩洛斯每个主要定居点附近，用来击落飞行生物。我认为可以将龙塔设置为只射怪兽，而不射空中的其他飞行物。这个任务我很看重，所以连你们中非弓箭手者我也会授予荣誉战斗法师头衔。钥匙就在我的领土南面入口附近的旧堡垒里，前些年食人魔和同伙从我这里把钥匙抢走了。你去把钥匙夺回来，我会奖励你的。你在那里对付这些怪兽不必心慈手软，他们抢走了我的哨所，罪有应得。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/events/Global.lua:13887
@@ -81950,7 +81950,7 @@ msgid ""
 "If I stop, they die.\n"
 "Can you rescue them for me?"
 msgstr ""
-"阿尔瓦的商人公会抓走了我的家人，以便确保我的忠诚。但是，在回去阿尔瓦的路上，他们的车队受到了食人妖和强盗的攻击。食人妖索格抓走了我的家人！他把我的家人带到了他在阿尔瓦地区的要塞中。现在，我被迫必须要替他注意阿尔瓦商人的动向。只要我服从他的命令，我的家人就可以继续活下来。如果我停了下来，他们就会死。你可以替我救出他们来吗？"
+"阿尔瓦的商人公会抓走了我的家人，以便确保我的忠诚。但是，在回去阿尔瓦的路上，他们的车队受到了食人魔和强盗的攻击。食人魔索格抓走了我的家人！他把我的家人带到了他在阿尔瓦地区的要塞中。现在，我被迫必须要替他注意阿尔瓦商人的动向。只要我服从他的命令，我的家人就可以继续活下来。如果我停了下来，他们就会死。你可以替我救出他们来吗？"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:1707 assets_dev/engine/events/Global.lua:2487
@@ -82133,14 +82133,14 @@ msgid ""
 "Excellent!\n"
 "Now that the Ogres are cleared from the roads and no longer inhabit the fortress, the roads to Ravenshore, Ironsand and Murmurwoods are safe again!\n"
 "Please take this 5000 gold as reward!"
-msgstr "太好了！现在食人妖都已经被杀光，通往渡鸦海滨、铁沙漠和低语之森的道路又再度安全了！请收下我这5000个金币当做奖赏！"
+msgstr "太好了！现在食人魔都已经被杀光，通往渡鸦海滨、铁沙漠和低语之森的道路又再度安全了！请收下我这5000个金币当做奖赏！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:1458 assets_dev/engine/events/Global.lua:2634
 msgid ""
 "You have not defeated all of the Ogres!\n"
 "The roads will not be safe until they are destroyed!"
-msgstr "你没有杀死所有的食人妖！如果你不把他们全部都杀光，道路上就没有安全可言！"
+msgstr "你没有杀死所有的食人魔！如果你不把他们全部都杀光，道路上就没有安全可言！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:1455 assets_dev/engine/events/Global.lua:2636
@@ -82149,24 +82149,24 @@ msgid ""
 "They harass and even kill travelers who seek to reach the city of Alvar. It would be of great service to Alvar if you were to eliminate all of the Ogres that harass the roads to Alvar and the Ogres in the fortress near the city of Alvar.\n"
 "Return to me when you have killed all of the ogres in this region, and I will reward you."
 msgstr ""
-"食人妖法师索格和他的部队就在天空出现一道白光的时候出现在这里。他们骚扰此地的居民，并且杀害想要前往阿尔瓦的旅人。如果你们可以杀死所有在附近区域和要塞里面的食人妖，这对阿尔瓦来说将是个福音。当你杀死了所有的食人妖之后，请回来找我，我会给予你适当的奖赏。"
+"食人魔法师索格和他的部队就在天空出现一道白光的时候出现在这里。他们骚扰此地的居民，并且杀害想要前往阿尔瓦的旅人。如果你们可以杀死所有在附近区域和要塞里面的食人魔，这对阿尔瓦来说将是个福音。当你杀死了所有的食人魔之后，请回来找我，我会给予你适当的奖赏。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:202 assets_dev/engine/events/Global.lua:2641
 msgid "Bounty for Ogre Ears"
-msgstr "食人妖耳朵的悬赏"
+msgstr "食人魔耳朵的悬赏"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:1714 assets_dev/engine/events/Global.lua:2642
 msgid ""
 "I pay 500 gold for Ogre Ears.\n"
 "The Merchant Guild of Alvar supports me in paying this bounty to anyone who can kill and ogre."
-msgstr "我愿意付500 个金币买你找来的每一个食人妖耳朵。阿尔瓦商人公会负责支付我这方面的花费。"
+msgstr "我愿意付500 个金币买你找来的每一个食人魔耳朵。阿尔瓦商人公会负责支付我这方面的花费。"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:1716 assets_dev/engine/events/Global.lua:2651
 msgid "Return to me with Ogre ears if you wish to be paid!"
-msgstr "如果你想要钱的话，请带食人妖耳朵来找我！"
+msgstr "如果你想要钱的话，请带食人魔耳朵来找我！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:203 assets_dev/engine/events/Global.lua:2654
@@ -82840,7 +82840,7 @@ msgid ""
 "Years and years ago, I remember hearing that Stanley journeyed to Ravage Roaming to speak with the Ogre Mage Zog about a curse that had fallen upon him.\n"
 "Apparently his memory was fading, and he was certain that an evil mage was responsible."
 msgstr ""
-"很多很多年以前，我记得听说过史坦力曾经到残破镇去和食人妖法师索格讨论他所中的一个诅咒。很明显地，他的记忆已在逐渐减退，一定是某位邪恶的法师对他下的诅咒吧！"
+"很多很多年以前，我记得听说过史坦力曾经到残破镇去和食人魔法师索格讨论他所中的一个诅咒。很明显地，他的记忆已在逐渐减退，一定是某位邪恶的法师对他下的诅咒吧！"
 
 # imported from engine_zz-names.po
 #: assets_dev/engine/events/Global.lua:3286
@@ -83088,7 +83088,7 @@ msgstr "以6500个金币购买伪造凭证"
 #: assets_dev/engine/events/Global.lua:3851
 msgid ""
 "These Forged Credit Vouchers are used by agents of the Ogre Mage Zog to acquire gold from the Merchants of Alvar."
-msgstr "食人妖法师索格的属下所用的伪造凭证可以从阿尔瓦商人手中领到一些金钱。"
+msgstr "食人魔法师索格的属下所用的伪造凭证可以从阿尔瓦商人手中领到一些金钱。"
 
 # imported from terms.engine.po
 #: assets_dev/engine/data_tables/map_stats.txt:57 assets_dev/engine/data_tables/npc_topic.txt:35 assets_dev/engine/events/Global.lua:377
@@ -83156,7 +83156,7 @@ msgstr "卖掉伪造凭证"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:37 assets_dev/engine/events/Global.lua:387
 msgid "Ancient Home Found!"
-msgstr "找到了食人妖古老家园！"
+msgstr "找到了食人魔古老家园！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:131 assets_dev/engine/events/Global.lua:388
@@ -83168,7 +83168,7 @@ msgid ""
 "Unfortunately the Elemental threat must be dealt with first, or no people will be safe! All Trolls among you have been promoted to War Troll, and their names will be forever remembered in our songs.\n"
 "I will teach the rest of you what skills I can, perhaps it will be enough to help you save all of Jadame."
 msgstr ""
-"你找到了食人妖古老家园？它就在低语之森的西边？这消息真是太好了。也许我们还有足够的时间让同胞迁移过去。不过，真遗憾我们必须先处理元素界入侵的威胁，否则在那之前没有任何人是安全的！\n"
+"你找到了食人魔古老家园？它就在低语之森的西边？这消息真是太好了。也许我们还有足够的时间让同胞迁移过去。不过，真遗憾我们必须先处理元素界入侵的威胁，否则在那之前没有任何人是安全的！\n"
 "在你们队伍之中的巨魔将会被晋升为战斗巨魔，他们的名号将会被永远记录在我们的歌谣之中。我将会教导你们我所会的技能，希望这能够协助你们拯救这个世界！"
 
 # imported from terms.engine.po
@@ -83424,7 +83424,7 @@ msgid ""
 "When I mentioned the Curse of the Stone, he said if I bothered him further, he would be sure to cage me with his pet Basilisk!\n"
 "Basilisks roam the Murmurwoods!"
 msgstr ""
-"你被派来寻找食人妖古老家园？我很欢迎你的帮助！我实在不知道接下来该怎么做，我找到的线索到了这边就断线了。没有人知道我们传说中所提到的什么石之诅咒。那个食人妖法师实在也没有帮上我们什么忙，索格，我好不容易才逃出了他恐怖的要塞。\n"
+"你被派来寻找食人魔古老家园？我很欢迎你的帮助！我实在不知道接下来该怎么做，我找到的线索到了这边就断线了。没有人知道我们传说中所提到的什么石之诅咒。那个食人魔法师实在也没有帮上我们什么忙，索格，我好不容易才逃出了他恐怖的要塞。\n"
 "不过，他无意中还是提供了我一些帮助。当我对他提到石之诅咒的时候，他说如果我再烦他，它就会把我丢给他的石化蜥蜴宠物当饲料！低语之森这边有很多会将猎物石化的石化蜥蜴！"
 
 # imported from packs (base v1.21)
@@ -83449,19 +83449,19 @@ msgstr "多谢你解除了石化蜥蜴的诅咒！赶快回去阿尔瓦！我们
 #: assets_dev/engine/data_tables/npc_topic_text.txt:148 assets_dev/engine/events/Global.lua:424
 msgid ""
 "Thanks for finding our Ancient Home, once the treat to Jadame has been handled we can begin to move there!"
-msgstr "多谢你替我们找到了食人妖古老家园，一旦我们让贾丹姆大陆脱离了目前的危机，我们就可以搬到那里去了！"
+msgstr "多谢你替我们找到了食人魔古老家园，一旦我们让贾丹姆大陆脱离了目前的危机，我们就可以搬到那里去了！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:41 assets_dev/engine/events/Global.lua:427
 msgid "Ancient Home"
-msgstr "食人妖古老家园"
+msgstr "食人魔古老家园"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:149 assets_dev/engine/events/Global.lua:428
 msgid ""
 "Have you found the Ancient Home for our Clan?\n"
 "Without its location, my people will surely perish!"
-msgstr "你替我们找到食人妖古老家园的位置了吗？如果你没有替我们找到那个地方，我们的同胞一定会全都完蛋的！"
+msgstr "你替我们找到食人魔古老家园的位置了吗？如果你没有替我们找到那个地方，我们的同胞一定会全都完蛋的！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:7 assets_dev/engine/events/Global.lua:43
@@ -85721,7 +85721,7 @@ msgstr "我们现在可以去港口了？但是我们还必须先穿过废弃神
 msgid ""
 "Did you know I was their captive for over six years? At first, I thought they were devils from hell, but now I am not so sure. They looked like devils surely, but did not act as demons. No, I think they were but another type of monstrous race, like ogres or goblins. Regardless, devils or not, I am glad the world is rid of them!"
 msgstr ""
-"你知道我曾经被他们俘虏过六年的时间吗？一开始，我以为他们是地狱来的恶魔，但现在我比较不能确定了。他们看起来的确很像恶魔，但行为却不像。不，我想他们也许只是另外一种怪物种族，就像食人妖或是大耳怪一样。不过，不管他们是不是恶魔，我都很高兴他们已经被杀光了！"
+"你知道我曾经被他们俘虏过六年的时间吗？一开始，我以为他们是地狱来的恶魔，但现在我比较不能确定了。他们看起来的确很像恶魔，但行为却不像。不，我想他们也许只是另外一种怪物种族，就像食人魔或是大耳怪一样。不过，不管他们是不是恶魔，我都很高兴他们已经被杀光了！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:1774 assets_dev/engine/events/Global.lua:5970
@@ -86038,7 +86038,7 @@ msgstr "雷格那人称自己属于无尽之海的帝国。这只不过是虚张
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:668 assets_dev/engine/events/Global.lua:6231
 msgid "Ogres and Bandits"
-msgstr "食人妖和盗匪"
+msgstr "食人魔和盗匪"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:1829 assets_dev/engine/events/Global.lua:6232
@@ -86046,7 +86046,7 @@ msgid ""
 "Over the last few weeks there have been reports of bandits and Ogres robbing travelers on all of the major roads of Jadame. Times just seem to be getting worse.\n"
 "Between the Regnan Pirates and these bandits it seems that no one is safe to travel by any means."
 msgstr ""
-"过去几周以来，食人妖和强盗似乎在贾丹姆大陆的各主要干道间四处劫掠。日子真是越来越难过了。海上有雷格那海盗，路上又有这些该死的强盗，我们根本没有任何方法可以旅行嘛！"
+"过去几周以来，食人魔和强盗似乎在贾丹姆大陆的各主要干道间四处劫掠。日子真是越来越难过了。海上有雷格那海盗，路上又有这些该死的强盗，我们根本没有任何方法可以旅行嘛！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:669 assets_dev/engine/events/Global.lua:6235
@@ -86637,20 +86637,20 @@ msgstr "是的，我们一定会组成一个很好的队伍！我们已经完成
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:713 assets_dev/engine/events/Global.lua:6494
 msgid "Ogre Raiders"
-msgstr "食人妖强盗"
+msgstr "食人魔强盗"
 
 # imported from engine.po
 #: assets_dev/engine/data_tables/npc_topic_text.txt:1893 assets_dev/engine/events/Global.lua:6496
 msgid ""
 "I tell you, with all that's going on, it's like an honest merchant can't get business done! I mean, we've always had to deal with Ogre raiders, but now they've grown so bold as to have built a fort right here in Alvar! Now no caravans can take the west road to Murmurwoods. The worst of it is most of my trade with the Temple of the Sun there!"
 msgstr ""
-"我告诉你，在这样的时节，诚实的商人实在赚不到钱哪！你看看，我们之前的确需要应付食人妖强盗，但是现在他们竟然大胆到就在阿尔瓦附近建造要塞！没有车队可以往西走去低语之森。最糟糕的是，我的生意大多是在该地的太阳神殿中！"
+"我告诉你，在这样的时节，诚实的商人实在赚不到钱哪！你看看，我们之前的确需要应付食人魔强盗，但是现在他们竟然大胆到就在阿尔瓦附近建造要塞！没有车队可以往西走去低语之森。最糟糕的是，我的生意大多是在该地的太阳神殿中！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:1894 assets_dev/engine/events/Global.lua:6499
 msgid ""
 "You have done us all a great service by clearing out the Ogre's fort. Now our caravans can freely travel to Murmurwoods. I thank you…and my purse certainly thanks you!"
-msgstr "你消灭了那座要塞中的食人妖，这实在帮了我们大忙！现在我的车队可以自由前往低语之森了！我非常感激你，我的钱包也是！"
+msgstr "你消灭了那座要塞中的食人魔，这实在帮了我们大忙！现在我的车队可以自由前往低语之森了！我非常感激你，我的钱包也是！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic_text.txt:32 assets_dev/engine/events/Global.lua:65
@@ -86795,7 +86795,7 @@ msgstr "恐怖海盗史坦力"
 msgid ""
 "That Stanley, now there's a Regnan with some spark! Why I hear he's the one that got us in good with that thar Zog the Jackal--some sort of Ogre or giant Troll or something, I think--a genuine barbarian king. Now we got us our ships on the seas and a bunch of club swinging devils on the land. I tell ya, the Great and Mighty Regnan Empire is headed for greatness, what with the likes of the Dread Pirate Stanley doing for us!"
 msgstr ""
-"那个史坦力啊，那可是个相当不错的雷格那人！我听说是他和那个什么叫做豺狼索格的食人妖还是什么东西的达成的协议。现在我们海上有海盗船，路上又有强盗四处乱跑。我告诉你，雷格那帝国目前真是如日中天啊，只要有恐怖海盗史坦力在为我们努力，我们一定会继续这样下去的！"
+"那个史坦力啊，那可是个相当不错的雷格那人！我听说是他和那个什么叫做豺狼索格的食人魔还是什么东西的达成的协议。现在我们海上有海盗船，路上又有强盗四处乱跑。我告诉你，雷格那帝国目前真是如日中天啊，只要有恐怖海盗史坦力在为我们努力，我们一定会继续这样下去的！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:55 assets_dev/engine/events/Global.lua:654
@@ -87202,7 +87202,7 @@ msgstr ""
 msgid ""
 "You cannot be promoted until the Ancient Troll Home has been found!\n"
 "Return here when you have found it and talk with Volog."
-msgstr "在你找到食人妖古老家园之前你不能够晋升！"
+msgstr "在你找到食人魔古老家园之前你不能够晋升！"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/npc_topic.txt:739 assets_dev/engine/events/Global.lua:6798
@@ -89754,7 +89754,7 @@ msgstr ""
 msgid ""
 "One of my customers, an Ogre that goes by the charming moniker of \"Zog the Jackal,\" has seriously betrayed my trust. I gave him an item of great value on promise of future payment. This rather large payment never arrived. I sent a messenger to demand return of the item--a Dragon's egg of great potential. This messenger was slain!Needless to say, this matter concerns me greatly. I have allotted both money and men for the purpose of revenge. If, however, you were to recover the egg for me from Zog's fortress in Ravage Roaming, I would be glad to pledge service to your alliance."
 msgstr ""
-"我的一名顾客，有个很有魅力的称号——食人妖“豺狼索格”，它背弃了我的信任。我给了他一个很有价值的物品，他也答应未来会付尾款，但是这尾款再也没有出现过。我派了一名信差去要求归还这个物品，龙蛋是个非常稀少的宝物！但这个信差竟然被杀害了。\n"
+"我的一名顾客，有个很有魅力的称号——食人魔“豺狼索格”，它背弃了我的信任。我给了他一个很有价值的物品，他也答应未来会付尾款，但是这尾款再也没有出现过。我派了一名信差去要求归还这个物品，龙蛋是个非常稀少的宝物！但这个信差竟然被杀害了。\n"
 " 不用说，这件事情让我很困扰，我花费了很多的人力和金钱想要复仇。如果，你能够从索格在残破镇的要塞中替我找回龙蛋，我将会很高兴加入你的联盟。"
 
 # imported from packs (base v1.21)
@@ -106329,7 +106329,7 @@ msgstr "元素"
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/arcomage_cards.txt:85 assets_dev/engine/data_tables/monster_data.txt:596 game/rules/maw/MawItemRules.cpp:821
 msgid "Ogre"
-msgstr "食人妖"
+msgstr "食人魔"
 
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/english/Global.txt:106 game/rules/maw/MawItemRules.cpp:822
@@ -115957,7 +115957,7 @@ msgstr "凯瑟琳女王号"
 
 # imported from packs (base v1.21)
 #~ msgid "You have not defeated all of the Ogres!"
-#~ msgstr "你没有杀死所有的食人妖！如果你不把他们全部都杀光，"
+#~ msgstr "你没有杀死所有的食人魔！如果你不把他们全部都杀光，"
 
 # imported from packs (base v1.21)
 #~ msgid "A Potion of Pure Luck would be of great assistance to any merchant."
@@ -116096,7 +116096,7 @@ msgstr "凯瑟琳女王号"
 
 # imported from packs (base v1.21)
 #~ msgid "I pay 500 gold for Ogre Ears."
-#~ msgstr "我愿意付500个金币买你找来的每一个食人妖耳朵。"
+#~ msgstr "我愿意付500个金币买你找来的每一个食人魔耳朵。"
 
 # imported from packs (base v1.21)
 #~ msgid "I an defenseless against the onslaught of the sea of fire!"
@@ -116156,12 +116156,12 @@ msgstr "凯瑟琳女王号"
 # imported from packs (base v1.21)
 #~ msgid ""
 #~ "Over the last few weeks there have been reports of bandits and Ogres robbing travelers on all of the major roads of Jadame. Times just seem to be getting worse."
-#~ msgstr "过去几周以来，食人妖和强盗似乎在贾丹姆大陆的各主要干道间四处劫掠。日子真是越来越难过了。"
+#~ msgstr "过去几周以来，食人魔和强盗似乎在贾丹姆大陆的各主要干道间四处劫掠。日子真是越来越难过了。"
 
 # imported from packs (base v1.21)
 #~ msgid ""
 #~ "Several of the warriors got together to go take care of the ogres that were camping on the road to Ravenshore."
-#~ msgstr "曾经有几名战士成群结队地准备对付那些在渡鸦海滨道路附近兴建要塞的食人妖。"
+#~ msgstr "曾经有几名战士成群结队地准备对付那些在渡鸦海滨道路附近兴建要塞的食人魔。"
 
 # imported from packs (base v1.21)
 #~ msgid "The sea of fire took us all by surprise."
@@ -116747,7 +116747,7 @@ msgstr "凯瑟琳女王号"
 # imported from packs (base v1.21)
 #~ msgid ""
 #~ "The village of Rust will always be in your debt for finding the Ancient Troll Home."
-#~ msgstr "铁锈镇将永远感激你找到了食人妖古老家园。"
+#~ msgstr "铁锈镇将永远感激你找到了食人魔古老家园。"
 
 # imported from packs (base v1.21)
 #~ msgid "Osric has instructed me to vote for your cause."

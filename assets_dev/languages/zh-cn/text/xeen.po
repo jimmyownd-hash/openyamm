@@ -19,7 +19,7 @@ msgstr "暗面"
 msgid ""
 "Energy disks (Ellinger needs 20): the Gremlin Court (3), Sharla's sprites and the Temple of Bark (2 and 2), Graalg's ogres (2), the Southern, Western and Eastern Towers (2 each), the Chalice of Protection (2), Gurodel's giants (2), Castle Kalindra's own safes."
 msgstr ""
-"能量盘（埃林格需要 20 个）：地精王庭（3）、莎拉的小精灵和树皮神殿（各 2）、格拉尔格的食人妖（2）、南塔、西塔和东塔（各 2）、守护圣杯（2）、古罗德尔的巨人（2），以及卡琳德拉城堡自己的保险箱。"
+"能量盘（埃林格需要 20 个）：地精王庭（3）、莎拉的小精灵和树皮神殿（各 2）、格拉尔格的食人魔（2）、南塔、西塔和东塔（各 2）、守护圣杯（2）、古罗德尔的巨人（2），以及卡琳德拉城堡自己的保险箱。"
 
 #: assets_dev/worlds/xeen/data_tables/english/autonote.txt:11
 msgid ""
@@ -225,7 +225,7 @@ msgstr "希瓦娜自由了，正在回莎拉树屋的路上。"
 #: assets_dev/worlds/xeen/data_tables/english/autonote.txt:48
 msgid ""
 "Ogre Pass, in Sprite Forest: Graalg's Ogres and their two forts. Kramer pays to be rid of them, a bounty if both forts burn."
-msgstr "小精灵森林里的食人妖山口：格拉尔格的食人妖和他们的两座要塞。克拉默出钱要除掉他们，两座要塞都烧掉还有赏金。"
+msgstr "小精灵森林里的食人魔山口：格拉尔格的食人魔和他们的两座要塞。克拉默出钱要除掉他们，两座要塞都烧掉还有赏金。"
 
 #: assets_dev/worlds/xeen/data_tables/english/autonote.txt:49
 msgid ""
@@ -598,7 +598,7 @@ msgstr "兽人把精灵的姐妹希瓦娜公主绑架到了树皮神殿里。莎
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:105
 msgid ""
 "Graalg's Ogres rob Kramer's caravans in Ogre Pass. Kramer pays to be rid of them; Graalg might be talked round."
-msgstr "格拉尔格的食人妖在食人妖隘口抢劫克拉默的商队。克拉默出钱要除掉他们；格拉尔格或许可以说服。"
+msgstr "格拉尔格的食人魔在食人魔隘口抢劫克拉默的商队。克拉默出钱要除掉他们；格拉尔格或许可以说服。"
 
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:106
 msgid ""
@@ -768,7 +768,7 @@ msgstr "女王的巫师埃林格说：龙法老金字塔的钥匙在卡琳德拉
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:27
 msgid ""
 "Energy disks: the gremlins, the sprites, the ogres, the four towers, the Temple of Bark and Kalindra's own safes hold them. Ellinger takes them five at a time."
-msgstr "能量盘：地精、精灵、食人妖、四座塔、树皮神殿以及卡琳德拉自己的保险柜里都有。埃林格每次收取五个。"
+msgstr "能量盘：地精、精灵、食人魔、四座塔、树皮神殿以及卡琳德拉自己的保险柜里都有。埃林格每次收取五个。"
 
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:28
 msgid ""
@@ -1128,7 +1128,7 @@ msgstr "游侠德里克的新娘西莉亚被僵尸掳进了行尸森林。"
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:92
 msgid ""
 "Ogres throw boulders at the boats around Rivercity. Captain Nystor wants them gone."
-msgstr "食人妖向河城周围的船只投掷巨石。尼斯托船长希望除掉它们。"
+msgstr "食人魔向河城周围的船只投掷巨石。尼斯托船长希望除掉它们。"
 
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:93
 msgid ""
@@ -1259,7 +1259,7 @@ msgstr "通往石像鬼巢穴的路。崖壁上的雕像，全都面朝着你。
 #: assets_dev/worlds/xeen/data_tables/english/trans.txt:29
 msgid ""
 "A cave with a boulder rolled aside for a door. Ogres expect no visitors they cannot eat."
-msgstr "一个洞穴，用一块滚到一边的巨石当门。食人妖不指望来访者，除非是吃不到的那种。"
+msgstr "一个洞穴，用一块滚到一边的巨石当门。食人魔不指望来访者，除非是吃不到的那种。"
 
 #: assets_dev/worlds/xeen/data_tables/english/trans.txt:3
 msgid ""
@@ -1534,7 +1534,7 @@ msgstr "食品室钥匙"
 
 #: assets_dev/worlds/xeen/data_tables/items.txt:16
 msgid "The Ogre Chieftain's key to his larder."
-msgstr "食人妖酋长的食品室钥匙。"
+msgstr "食人魔酋长的食品室钥匙。"
 
 #: assets_dev/worlds/xeen/data_tables/items.txt:17
 msgid "Elixir of Restoration"
@@ -2729,7 +2729,7 @@ msgstr "堡景谷"
 
 #: assets_dev/worlds/xeen/data_tables/map_stats.txt:15
 msgid "Sprite Forest and Ogre Pass"
-msgstr "小精灵森林与食人妖山口"
+msgstr "小精灵森林与食人魔山口"
 
 #: assets_dev/worlds/xeen/data_tables/map_stats.txt:16
 msgid "Sandcaster and the Aging Forest"
@@ -2854,7 +2854,7 @@ msgstr "失魂地牢"
 
 #: assets_dev/worlds/xeen/data_tables/map_stats.txt:70
 msgid "Ogre Forts"
-msgstr "食人妖要塞"
+msgstr "食人魔要塞"
 
 #: assets_dev/worlds/xeen/data_tables/map_stats.txt:72
 msgid "Great Pyramid"
@@ -3660,7 +3660,7 @@ msgstr "没有元音的骑士"
 
 #: assets_dev/worlds/xeen/data_tables/monster_data.txt:34 assets_dev/worlds/xeen/data_tables/monster_data.txt:38
 msgid "Ogre Brute"
-msgstr "食人妖莽汉"
+msgstr "食人魔莽汉"
 
 #: assets_dev/worlds/xeen/data_tables/monster_data.txt:341 assets_dev/worlds/xeen/data_tables/npc.txt:238
 msgid "Sablewing"
@@ -3687,7 +3687,7 @@ msgstr "长着地精耳朵的女孩"
 
 #: assets_dev/worlds/xeen/data_tables/monster_data.txt:35 assets_dev/worlds/xeen/data_tables/monster_data.txt:39 assets_dev/worlds/xeen/data_tables/npc.txt:318
 msgid "Ogre Chief"
-msgstr "食人妖酋长"
+msgstr "食人魔酋长"
 
 #: assets_dev/worlds/xeen/data_tables/monster_data.txt:36
 msgid "Graalg's Brute"
@@ -7463,7 +7463,7 @@ msgstr "准备好骑行了吗？"
 
 #: assets_dev/worlds/xeen/data_tables/npc_greet.txt:252
 msgid "The ogres burned two of my wagons. I pay well for two of their forts."
-msgstr "食人妖烧了我两辆马车。我愿出高价买下他们的两座堡垒。"
+msgstr "食人魔烧了我两辆马车。我愿出高价买下他们的两座堡垒。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_greet.txt:253
 msgid ""
@@ -9272,7 +9272,7 @@ msgstr "你要是有兴趣，我可以用船把你送到东岸去。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_greet.txt:67
 msgid "Those Ogres are ruining me!"
-msgstr "那些食人妖要把我毁了！"
+msgstr "那些食人魔要把我毁了！"
 
 #: assets_dev/worlds/xeen/data_tables/npc_greet.txt:68
 msgid "A mace settles arguments. I'll show you how."
@@ -9419,7 +9419,7 @@ msgstr "没有鱼咬钩。"
 # imported from xeen_zz-names.po
 #: assets_dev/worlds/xeen/data_tables/npc_greet.txt:83
 msgid "Nystor's boats used to run upriver. Then the ogres came."
-msgstr "尼斯托的船以前逆流而上。后来食人妖来了。"
+msgstr "尼斯托的船以前逆流而上。后来食人魔来了。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_greet.txt:84
 msgid "Get lost. Can't you see I'm drinkin'?"
@@ -10611,7 +10611,7 @@ msgstr "碎石，里面没有一点绿色。"
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:116 assets_dev/worlds/xeen/events/common/xeen_quests.lua:1085
 msgid ""
 "I see little round things that hum. Twenty of them. Gremlins, sprites, ogres, the towers. Ellinger counts them."
-msgstr "我看见嗡嗡响的小圆东西。二十个。地精、精灵、食人妖、各座塔。埃林格在数它们。"
+msgstr "我看见嗡嗡响的小圆东西。二十个。地精、精灵、食人魔、各座塔。埃林格在数它们。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:875 assets_dev/worlds/xeen/events/common/xeen_quests.lua:10854
 msgid "You found an emerald handle."
@@ -12278,25 +12278,25 @@ msgstr "德里克在下山的路上发现了这个。我对他说，这把剑对
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:696 assets_dev/worlds/xeen/events/common/xeen_quests.lua:2455
 msgid ""
 "Thank you for getting rid of the Ogres. Here is your reward. The upriver run opens tomorrow."
-msgstr "谢谢你们除掉了食人妖。这是你们的奖励。逆流航线明天开通。"
+msgstr "谢谢你们除掉了食人魔。这是你们的奖励。逆流航线明天开通。"
 
 # imported from 28-v3.6-supplement_text_xeen_zz-v3.6.po
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:697 assets_dev/worlds/xeen/events/common/xeen_quests.lua:2464
 msgid ""
 "The Ogres aren't gone yet. Their lair is in the hills to the Northwest of here, up the north river. Their Chieftain directs the throwing from a ledge above the gorge. Kill him and the band breaks."
-msgstr "食人妖还没走光。它们的巢穴在这里西北方的山丘里，沿北边那条河往上走。它们的首领站在峡谷上方的石架上指挥投掷。杀了他，这帮家伙就散了。"
+msgstr "食人魔还没走光。它们的巢穴在这里西北方的山丘里，沿北边那条河往上走。它们的首领站在峡谷上方的石架上指挥投掷。杀了他，这帮家伙就散了。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:698 assets_dev/worlds/xeen/events/common/xeen_quests.lua:2467
 msgid ""
 "Those Ogres are ruining me! For months they have been throwing boulders at the boats that ply the waters around here. Three of my ships have gone to the bottom in as many months because the Ogres like the sound of crunching wood and screaming men. I want those Ogres gone and I am willing to pay well for the service."
 msgstr ""
-"那些食人妖要毁了我！几个月来它们一直向这一带水域航行的船只投掷巨石。三个月里我的三艘船沉了底，因为食人妖喜欢木头碎裂和男人尖叫的声音。我要那些食人妖消失，我愿意为此付出高价。"
+"那些食人魔要毁了我！几个月来它们一直向这一带水域航行的船只投掷巨石。三个月里我的三艘船沉了底，因为食人魔喜欢木头碎裂和男人尖叫的声音。我要那些食人魔消失，我愿意为此付出高价。"
 
 # imported from packs (base v1.21)
 #: assets_dev/worlds/xeen/data_tables/npc_topic.txt:127 assets_dev/worlds/xeen/data_tables/npc_topic.txt:177 assets_dev/worlds/xeen/events/common/xeen_quests.lua:2474
 #: assets_dev/worlds/xeen/events/common/xeen_quests.lua:3249
 msgid "Ogres"
-msgstr "食人妖"
+msgstr "食人魔"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:695 assets_dev/worlds/xeen/events/common/xeen_quests.lua:2476
 msgid ""
@@ -12936,21 +12936,21 @@ msgstr "兽人萨满说谎，他的茶有毒。当心点。"
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:925 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3230
 msgid ""
 "Thank you so much for getting rid of the Ogres! My caravans can now get through the pass safely. Here, take this gold as a reward."
-msgstr "非常感谢你们除掉了食人妖！我的商队现在可以安全通过隘口了。这里，拿着这些金币作为奖励。"
+msgstr "非常感谢你们除掉了食人魔！我的商队现在可以安全通过隘口了。这里，拿着这些金币作为奖励。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:926 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3238
 msgid "There are still Ogres attacking my caravans. Please do something!"
-msgstr "还是有食人妖在袭击我的商队。请做点什么！"
+msgstr "还是有食人魔在袭击我的商队。请做点什么！"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:927 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3241
 msgid ""
 "These blasted Ogres are killing my business. Every time I try to get a caravan through Ogre Pass they attack it, stealing everything. Get rid of them for me. There is a reward, and a bounty if both their forts burn."
 msgstr ""
-"这些该死的食人妖正在毁掉我的生意。每次我想带商队通过食人妖隘口，它们都会攻击，抢走一切。替我除掉它们。有奖励，如果两座堡垒都被烧毁，还有赏金。"
+"这些该死的食人魔正在毁掉我的生意。每次我想带商队通过食人魔隘口，它们都会攻击，抢走一切。替我除掉它们。有奖励，如果两座堡垒都被烧毁，还有赏金。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:924 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3251
 msgid "The caravans run through Ogre Pass on time. Nearly on time. On a day."
-msgstr "商队按时通过食人妖山口了。差不多按时。在某一天。"
+msgstr "商队按时通过食人魔山口了。差不多按时。在某一天。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:928 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3260
 msgid ""
@@ -12999,7 +12999,7 @@ msgstr "我们没有更多的能量盘了。"
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:934 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3307
 msgid ""
 "We are Ogres! We take what we want. Yesterday, we took the Sardaj's Energy disks! (grunt) Here are two energy disks. Caravans? Fine. We let caravans pass. Boring, but fine."
-msgstr "我们是食人妖！我们想拿什么就拿什么。昨天，我们拿了萨尔达的能量盘！（咕噜）这里有两个能量盘。商队？行。我们放商队过。无聊，但行。"
+msgstr "我们是食人魔！我们想拿什么就拿什么。昨天，我们拿了萨尔达的能量盘！（咕噜）这里有两个能量盘。商队？行。我们放商队过。无聊，但行。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic.txt:183 assets_dev/worlds/xeen/data_tables/npc_topic.txt:256 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3317
 #: assets_dev/worlds/xeen/events/common/xeen_quests.lua:4174
@@ -13032,7 +13032,7 @@ msgstr "那你们别想活着离开这片土地！"
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:946 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3354
 msgid ""
 "We would gladly give energy disks to you if we had them, but the Ogres stole the only ones we owned."
-msgstr "如果我们有能量盘，我们会很乐意给你们，但食人妖偷走了我们仅有的几个。"
+msgstr "如果我们有能量盘，我们会很乐意给你们，但食人魔偷走了我们仅有的几个。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic.txt:188 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3360
 msgid "Help against Alamar"
@@ -13341,7 +13341,7 @@ msgstr "大南塔在精灵森林里，传闻是盗贼的藏身处。盗贼会记
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1072 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3683
 msgid ""
 "A thief bragged of it in his haste to escape: the Great Southern Tower, in the woods south of Ogre Pass. It is the only help I can offer. Whoever took the Jewel of Ages went there first."
-msgstr "一个盗贼在匆忙逃跑时吹嘘过：大南塔，在食人妖隘口以南的树林里。这是我所能提供的唯一帮助。偷走时代之宝的人先去了那里。"
+msgstr "一个盗贼在匆忙逃跑时吹嘘过：大南塔，在食人魔隘口以南的树林里。这是我所能提供的唯一帮助。偷走时代之宝的人先去了那里。"
 
 #: assets_dev/worlds/xeen/data_tables/map_stats.txt:59 assets_dev/worlds/xeen/data_tables/npc_topic.txt:212 assets_dev/worlds/xeen/events/common/xeen_quests.lua:3690
 #: assets_dev/worlds/xeen/events/maps/xeen_d2.lua:349
@@ -14368,7 +14368,7 @@ msgstr "隘口"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1642 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4485
 msgid "The ogres in the pass charge a toll. In teeth. Mostly yours."
-msgstr "隘口里的食人妖收过路费。收的是牙。主要是你们的。"
+msgstr "隘口里的食人魔收过路费。收的是牙。主要是你们的。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic.txt:325 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4488
 msgid "Genies"
@@ -15874,7 +15874,7 @@ msgstr "升降机纹丝不动。埃林格不接待没有挣得爬楼梯资格的
 msgid ""
 "A list in Ellinger's hand: \"Discs. Gremlins (3, if they can be made to talk). Sprites. Ogres. The towers, two each. The Temple of Bark. The castle itself, once it is back. The giants, if anyone is that brave.\""
 msgstr ""
-"埃林格笔迹的清单：“能量盘。地精（3个，如果能让他们开口）。精灵。食人妖。四座塔，每座两个。树皮神殿。城堡本身，等它回来之后。巨人，如果有人有这么勇敢。”"
+"埃林格笔迹的清单：“能量盘。地精（3个，如果能让他们开口）。精灵。食人魔。四座塔，每座两个。树皮神殿。城堡本身，等它回来之后。巨人，如果有人有这么勇敢。”"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:150 assets_dev/worlds/xeen/events/common/xeen_quests.lua:5869
 msgid ""
@@ -17713,7 +17713,7 @@ msgstr "西莉亚手上沾着面粉打开了门。“是你们！德里克，看
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:699 assets_dev/worlds/xeen/events/common/xeen_quests.lua:8384
 msgid ""
 "The ogres' lair, in the river bluff. Boulders stacked by the cliff edge, and a smell of cooking you would rather not ask about."
-msgstr "食人妖的巢穴，在河岸悬崖上。巨石堆在崖边，还有一股你最好别问是什么在煮的味道。"
+msgstr "食人魔的巢穴，在河岸悬崖上。巨石堆在崖边，还有一股你最好别问是什么在煮的味道。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:701 assets_dev/worlds/xeen/events/common/xeen_quests.lua:8396
 msgid "Nothing is left to break."
@@ -17730,7 +17730,7 @@ msgstr "一个空架子。"
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:702 assets_dev/worlds/xeen/events/common/xeen_quests.lua:8409
 msgid ""
 "You knock the cross-beam out of the rack, and the whole heap of boulders goes thundering over the cliff into the river. That is the end of the ogres' ammunition."
-msgstr "你把横梁从架子上撞掉，整堆巨石轰隆隆地滚下悬崖落入河中。这就是食人妖弹药的终结。"
+msgstr "你把横梁从架子上撞掉，整堆巨石轰隆隆地滚下悬崖落入河中。这就是食人魔弹药的终结。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:49 assets_dev/worlds/xeen/events/common/xeen_quests.lua:841
 msgid "The Sixth Mirror. In pieces. It is a pity about the mirror, though."
@@ -18377,7 +18377,7 @@ msgstr "一个声音吼道：“喂养树根，树木才会结果！喂养树枝
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:938 assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:940 assets_dev/worlds/xeen/events/common/xeen_quests.lua:9241
 #: assets_dev/worlds/xeen/events/common/xeen_quests.lua:9264
 msgid "Ash, and a smell of burned ogre laundry."
-msgstr "灰烬，还有一股烧焦的食人妖衣物的气味。"
+msgstr "灰烬，还有一股烧焦的食人魔衣物的气味。"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:937 assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:939 assets_dev/worlds/xeen/events/common/xeen_quests.lua:9245
 #: assets_dev/worlds/xeen/events/common/xeen_quests.lua:9268
@@ -20159,7 +20159,7 @@ msgstr "莫斯贝尔的凉亭"
 #: assets_dev/worlds/xeen/events/maps/xeen_d2.lua:331 assets_dev/worlds/xeen/events/maps/xeen_d2.lua:346 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:233
 #: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:235 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:238 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:240
 msgid "Ogre Pass"
-msgstr "食人妖山口"
+msgstr "食人魔山口"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_d2.lua:334 assets_dev/worlds/xeen/events/maps/xeen_d2.lua:352
 msgid "Bark Glade"
@@ -20210,7 +20210,7 @@ msgstr "一块里程碑"
 #: assets_dev/worlds/xeen/events/maps/xeen_d2.lua:432
 msgid ""
 "SANDCASTER. Under it, newer: OGRES IN THE PASS. PAY OR GO ROUND. There is no round."
-msgstr "沙堡镇。下面是更新的字：山口有食人妖。付钱或绕道。没有路可绕。"
+msgstr "沙堡镇。下面是更新的字：山口有食人魔。付钱或绕道。没有路可绕。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_d2.lua:436 assets_dev/worlds/xeen/events/maps/xeen_d2.lua:438
 msgid "The Whispering Stone"
@@ -20248,7 +20248,7 @@ msgstr "空地上的小屋"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_d2.lua:70 assets_dev/worlds/xeen/events/maps/xeen_d2.lua:76
 msgid "Ogre blockhouse"
-msgstr "食人妖碉堡"
+msgstr "食人魔碉堡"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_d2.lua:73 assets_dev/worlds/xeen/events/maps/xeen_d2.lua:79
 msgid "A burned blockhouse"
@@ -24216,7 +24216,7 @@ msgstr "破碎的盘盒"
 msgid ""
 "A disk case of Sardaj beadwork, smashed open and empty. Scratched into its lid in a big ogre hand: \"We are Ogres! We take what we want. Yesterday, we took the Sardaj's Energy disks!\""
 msgstr ""
-"一只萨尔达珠串工艺的盘盒，被砸开了，空空如也。盖子上用大大的食人妖笔迹划着：“我们是食人妖！我们想拿什么就拿什么。昨天，我们拿走了萨尔达的能量盘！”"
+"一只萨尔达珠串工艺的盘盒，被砸开了，空空如也。盖子上用大大的食人魔笔迹划着：“我们是食人魔！我们想拿什么就拿什么。昨天，我们拿走了萨尔达的能量盘！”"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:248
 msgid "Graalg's hall: a bigger fire, a seat of antlers. Nobody is home."
@@ -24229,7 +24229,7 @@ msgstr "一座围着火坑的木厅，墙上挂着兽皮，一张长桌摆满偷
 
 #: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:266
 msgid "The ogres' kennel. Sabertooths lift their heads from the gnawed logs."
-msgstr "食人妖的犬舍。剑齿虎从啃过的原木上抬起头。"
+msgstr "食人魔的犬舍。剑齿虎从啃过的原木上抬起头。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:270 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:305 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:308
 #: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:351 assets_dev/worlds/xeen/events/maps/xeen_xd23.lua:56 assets_dev/worlds/xeen/events/maps/xeen_xd23.lua:98
@@ -24242,7 +24242,7 @@ msgstr "你们暂且没动堡垒。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:303 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:349
 msgid "You've found an Ogre fort, but the Ogres are out hunting. Burn?"
-msgstr "你们发现了一座食人妖堡垒，但食人妖们出去打猎了。要烧吗？"
+msgstr "你们发现了一座食人魔堡垒，但食人魔们出去打猎了。要烧吗？"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:304 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:350
 msgid "Burn (Yes/No)?"
@@ -24260,13 +24260,13 @@ msgstr "格拉尔格的座位"
 #: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:364
 msgid ""
 "Graalg's seat, a heap of antlers and bones. Above it a fat purse of Alamar's gold hangs on a hook, nailed there for every ogre to see."
-msgstr "格拉尔格的座位，一堆鹿角和骨头。上方的挂钩上挂着一只鼓鼓的阿拉玛金币钱袋，钉在那里让每个食人妖都能看见。"
+msgstr "格拉尔格的座位，一堆鹿角和骨头。上方的挂钩上挂着一只鼓鼓的阿拉玛金币钱袋，钉在那里让每个食人魔都能看见。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:594
 msgid ""
 "Ogre Pass: a fort of the ogres on its knoll, timber and hides inside a log palisade, and another across the road joined to it under the pass. Kramer pays for burned forts; Graalg keeps what he takes in his own quarters in the east fort."
 msgstr ""
-"食人妖山口：山丘上有一座食人妖的堡垒，原木栅栏里是木头和兽皮，路对面还有一座，在山口下与它相连。克拉默出钱烧堡垒；格拉尔格把抢来的东西放在东堡自己的住处。"
+"食人魔山口：山丘上有一座食人魔的堡垒，原木栅栏里是木头和兽皮，路对面还有一座，在山口下与它相连。克拉默出钱烧堡垒；格拉尔格把抢来的东西放在东堡自己的住处。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_dd14.lua:10
 msgid ""
@@ -25490,7 +25490,7 @@ msgstr ""
 msgid ""
 "Unprompted, the skull begins to speak: To make a Potion of Personality, gather together the ground horn of a Unicorn, the tanned hide of an Ogre, and the blood of a monkeydog sacrificed 'neath the blackness of a new moon. Slowly pour a half part of the blood into a twenty gallon cauldron and mix in the horn powder. Heat to a low simmer and let sit for three days. At the stroke of midnight on the third night, drop the Ogre hide into the stew and stir rapidly. If the hide dissolves any sooner or later than three minutes, the brew is sour and will turn its drinkers to stone. Makes one serving."
 msgstr ""
-"头骨没人问就开口了：要做个性药水，需集齐独角兽的角粉、食人妖的鞣制兽皮，还有在新月的黑暗下献祭的猴犬之血。把半份血慢慢倒进二十加仑的大锅，混入角粉。以小火慢炖，放置三天。第三夜午夜钟响时，把食人妖兽皮丢进炖汤，快速搅拌。如果兽皮溶解得比三分钟早或晚，药汤就是酸的，会把饮用者变成石头。可制一份。"
+"头骨没人问就开口了：要做个性药水，需集齐独角兽的角粉、食人魔的鞣制兽皮，还有在新月的黑暗下献祭的猴犬之血。把半份血慢慢倒进二十加仑的大锅，混入角粉。以小火慢炖，放置三天。第三夜午夜钟响时，把食人魔兽皮丢进炖汤，快速搅拌。如果兽皮溶解得比三分钟早或晚，药汤就是酸的，会把饮用者变成石头。可制一份。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_dd20.lua:359
 msgid ""
@@ -27901,7 +27901,7 @@ msgstr "尼斯托的告示"
 msgid ""
 "Captain Nystor: \"Those Ogres are ruining me! For months they have been throwing boulders at the boats that ply the waters around here. I want those Ogres gone and I am willing to pay well for the service.\" Their lair is in the hills north-west, up the north river."
 msgstr ""
-"尼斯托船长：“那些食人妖要毁了我！几个月来他们一直向在这一带水域航行的船扔巨石。我要那些食人妖消失，愿意出高价。”他们的巢穴在西北方的山丘里，沿北河上去。"
+"尼斯托船长：“那些食人魔要毁了我！几个月来他们一直向在这一带水域航行的船扔巨石。我要那些食人魔消失，愿意出高价。”他们的巢穴在西北方的山丘里，沿北河上去。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:380
 msgid ""
@@ -27977,7 +27977,7 @@ msgstr "一位酒馆客人：“这才叫狂野的镇子。”"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:464 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:466
 msgid "Enter the Ogre Lair"
-msgstr "进入食人妖巢穴"
+msgstr "进入食人魔巢穴"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:469 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:471 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:474
 #: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:476 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:479 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:481
@@ -27986,7 +27986,7 @@ msgstr "巨石"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:470 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:475 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:480
 msgid "Boulders thrown into the river by the ogres: no boat gets past."
-msgstr "食人妖扔进河里的巨石：没有船能通过。"
+msgstr "食人魔扔进河里的巨石：没有船能通过。"
 
 #: assets_dev/worlds/xeen/data_tables/house_data.txt:221 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:48 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:50
 #: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:53
@@ -28056,16 +28056,16 @@ msgstr "游侠的帐篷"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:630
 msgid "The boulder does not budge. An ogre could move it (Might 30)."
-msgstr "巨石纹丝不动。食人妖也许能挪动它（力量 30）。"
+msgstr "巨石纹丝不动。食人魔也许能挪动它（力量 30）。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:635
 msgid ""
 "You heave the boulder aside: an ogre's stash of coins lies under it. +400 gold"
-msgstr "你们把巨石掀到一边：下面有食人妖藏的一堆钱币。+400 金币"
+msgstr "你们把巨石掀到一边：下面有食人魔藏的一堆钱币。+400 金币"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:639
 msgid "The ogres' bridge"
-msgstr "食人妖的桥"
+msgstr "食人魔的桥"
 
 #: assets_dev/worlds/xeen/data_tables/house_data.txt:212 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:64 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:66
 #: assets_dev/worlds/xeen/events/maps/xeen_x2.lua:69
@@ -28074,7 +28074,7 @@ msgstr "银行"
 
 #: assets_dev/worlds/xeen/data_tables/map_stats.txt:53 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:642 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:669
 msgid "Ogre Lair"
-msgstr "食人妖巢穴"
+msgstr "食人魔巢穴"
 
 #: assets_dev/worlds/xeen/data_tables/map_stats.txt:35 assets_dev/worlds/xeen/data_tables/town_portal_switch.txt:6 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:654
 #: assets_dev/worlds/xeen/events/maps/xeen_x3.lua:608 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:1056 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:1058
@@ -28911,7 +28911,7 @@ msgstr "你们冲向刺靶，躲开摆过来的沙袋。（休息之前 +5 准�
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:689 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:697
 msgid "The ogres' fire"
-msgstr "食人妖的火堆"
+msgstr "食人魔的火堆"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:691
 msgid "Ashes and gnawed bones."
@@ -28920,11 +28920,11 @@ msgstr "灰烬和啃过的骨头。"
 #: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:696
 msgid ""
 "You scatter the ogres' fire into their bedding and the camp burns. (+1,500 experience)"
-msgstr "你们把食人妖的火堆踢进他们的铺盖里，营地烧了起来。（+1,500 经验）"
+msgstr "你们把食人魔的火堆踢进他们的铺盖里，营地烧了起来。（+1,500 经验）"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:700 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:702
 msgid "The ogres' loot"
-msgstr "食人妖的战利品"
+msgstr "食人魔的战利品"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:705 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:707
 msgid "Boundary stone"
@@ -28996,7 +28996,7 @@ msgstr "尼斯托船长的码头"
 #: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:769
 msgid ""
 "A mooring post with Captain Nystor's mark. \"Closed until the ogres stop throwing boulders.\""
-msgstr "一根系着尼斯托船长标记的系船柱。“食人妖不再扔巨石之前，停业。”"
+msgstr "一根系着尼斯托船长标记的系船柱。“食人魔不再扔巨石之前，停业。”"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x4.lua:776 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:778
 msgid "A fallen charger's saddlebags"
@@ -29341,7 +29341,7 @@ msgstr "蒸汽和暖意：+100 生命值"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x5.lua:459 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:467
 msgid "The ogres' camp"
-msgstr "食人妖的营地"
+msgstr "食人魔的营地"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_x5.lua:461 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:484
 msgid "Ash and a few charred bones."
@@ -34208,11 +34208,11 @@ msgstr "闩横在大门的叉形柱子里。先把闩抬起来。"
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:110
 msgid ""
 "The log gate does not move: it is barred on the inside. A reek of old bones and rotten meat blows from a crack in the west wall of the mouth: the ogres throw their scraps down there, and what they throw down, you can climb up."
-msgstr "原木门纹丝不动：它从里面闩住了。西壁洞口的一道裂缝里吹来陈年骨头和腐肉的臭味：食人妖把残渣扔到那里，而他们扔下去的东西，你们能爬上来。"
+msgstr "原木门纹丝不动：它从里面闩住了。西壁洞口的一道裂缝里吹来陈年骨头和腐肉的臭味：食人魔把残渣扔到那里，而他们扔下去的东西，你们能爬上来。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:117 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:131
 msgid "Ogre lair"
-msgstr "食人妖巢穴"
+msgstr "食人魔巢穴"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:119
 msgid ""
@@ -34222,17 +34222,17 @@ msgstr "酋长的巨石座椅，挂满了尼斯托船只的战利品。现在打
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:136
 msgid ""
 "A heavy plank door with an iron lock. The Ogre Chieftain keeps its key on his belt; he directs the boulder throwing on the ledge beyond the quarry."
-msgstr "一道带铁锁的厚木板门。食人妖酋长把钥匙挂在腰带上；他在采石场之外的岩架上指挥扔巨石。"
+msgstr "一道带铁锁的厚木板门。食人魔酋长把钥匙挂在腰带上；他在采石场之外的岩架上指挥扔巨石。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:148
 msgid ""
 "Daylight and the roar of the river! The ledge hangs over the gorge. At its south end a heap of boulders waits on a timber rack, and the Ogre Chieftain bellows at his throwers."
-msgstr "日光和河水的轰鸣！岩架悬在峡谷上。南端，一堆巨石放在木架上，食人妖酋长对他的投掷手们咆哮。"
+msgstr "日光和河水的轰鸣！岩架悬在峡谷上。南端，一堆巨石放在木架上，食人魔酋长对他的投掷手们咆哮。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:157
 msgid ""
 "Bones and refuse slither under your feet: the ogres throw their scraps down this crack. Something growls above."
-msgstr "骨头和垃圾在你们脚下滑动：食人妖把残渣从这条裂缝扔下来。上方有什么东西在低吼。"
+msgstr "骨头和垃圾在你们脚下滑动：食人魔把残渣从这条裂缝扔下来。上方有什么东西在低吼。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:161 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:172
 msgid "Boulder rack"
@@ -34247,7 +34247,7 @@ msgstr "你们翻过护墙，掉进下面的河里。水流把你们冲下峡谷
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:52
 msgid ""
 "The Ogre Chieftain crashes down, and his band is broken: Captain Nystor will pay for this. A heavy iron key hangs from his belt."
-msgstr "食人妖首领轰然倒下，他的团伙也垮了：尼斯托船长会为此付赏钱。他腰带上挂着一把沉重的铁钥匙。"
+msgstr "食人魔首领轰然倒下，他的团伙也垮了：尼斯托船长会为此付赏钱。他腰带上挂着一把沉重的铁钥匙。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:63
 msgid "A boulder comes bounding down the chute behind you!"
@@ -34255,12 +34255,12 @@ msgstr "一块巨石沿着滑槽在你们身后蹦着滚下来！"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:67 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:69
 msgid "Leave the Ogre Lair"
-msgstr "离开食人妖巢穴"
+msgstr "离开食人魔巢穴"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:84
 msgid ""
 "Below, a great cauldron bubbles over the fire in the cooking pit: the ogres' supper. Best not to look in."
-msgstr "下面，一口大锅在烹饪坑的火上冒泡：食人妖的晚饭。最好别往里看。"
+msgstr "下面，一口大锅在烹饪坑的火上冒泡：食人魔的晚饭。最好别往里看。"
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:90
 msgid "The bar is up; the gate opens on the mouth."
@@ -34345,7 +34345,7 @@ msgstr "辛恩世界"
 
 #~ msgid ""
 #~ "The Ogres aren't gone yet. I think their base of operation is in the hills to the Northwest of here, up the north river."
-#~ msgstr "食人妖还没走。我想它们的据点在这里西北方的山丘里，沿着北河上去。"
+#~ msgstr "食人魔还没走。我想它们的据点在这里西北方的山丘里，沿着北河上去。"
 
 #~ msgid ""
 #~ "I can teach you how to swim for a mere 100 gold. Or sell you a Water Walk scroll, if you sink."
@@ -34378,7 +34378,7 @@ msgstr "辛恩世界"
 
 #~ msgid ""
 #~ "The Ogre Chieftain crashes down. A heavy iron key hangs from his belt."
-#~ msgstr "食人妖酋长轰然倒下。一把沉重的铁钥匙挂在他腰带上。"
+#~ msgstr "食人魔酋长轰然倒下。一把沉重的铁钥匙挂在他腰带上。"
 
 #~ msgid ""
 #~ "Crazed sprites stole Danulf the Faery King's Wand of Faery Magic. They nest in the south woods."
@@ -34662,7 +34662,7 @@ msgstr "辛恩世界"
 #~ msgstr "你们发现了变压器！要摧毁它吗？"
 
 #~ msgid "You have found an Ogre lair.  Destroy?"
-#~ msgstr "你们发现了一座食人妖巢穴。要摧毁吗？"
+#~ msgstr "你们发现了一座食人魔巢穴。要摧毁吗？"
 
 #~ msgid "The Guild of Spirit takes all who seek. And pay."
 #~ msgstr "灵魂公会接纳所有寻求者。当然要付费。"
