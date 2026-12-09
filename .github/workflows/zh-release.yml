@@ -14,13 +14,13 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: stage-windows-x64
-          run-id: 48341299236
+          run-id: 48398991153
           github-token: ${{ github.token }}
           path: win
       - name: Package
         run: |
           (cd win && zip -r -9 ../OpenYAMM-3.12-gamepad-polish-windows.zip .)
-          { echo 'Test build (Windows, based on official 3.12 main + PR 116): quick spells on Back + A/B/X/Y, D-pad repeat on screens, right stick press = inspect, rumble only on blows. Needs the 3.12 game. Not yet tested in game.'; echo; echo '测试版（Windows，基于官方 3.12）：Back+A/B/X/Y 快捷法术 1-4，菜单里按住十字键连续移动，右摇杆按下=查看，只有被打才震动。需要 3.12 的游戏。还没在游戏里测过。'; echo; echo 'zip contents / 压缩包内容:'; echo '```'; unzip -Z1 OpenYAMM-3.12-gamepad-polish-windows.zip | grep -v '/$' | grep -v shaders | head -60; echo '```'; } > notes.md
+          { echo 'Test build (Windows, based on official 3.12 main + PR 116): quick spells on Back + A/B/X/Y, D-pad repeat on screens, right stick press = inspect, rumble only on blows. Needs the 3.12 game. Fix: opening the inventory with a gamepad on no longer lags with a full party.'; echo; echo '测试版（Windows，基于官方 3.12）：Back+A/B/X/Y 快捷法术 1-4，菜单里按住十字键连续移动，右摇杆按下=查看，只有被打才震动。需要 3.12 的游戏。修复：开着手柄时五人队进物品栏卡顿。还没在游戏里测过。'; echo; echo 'zip contents / 压缩包内容:'; echo '```'; unzip -Z1 OpenYAMM-3.12-gamepad-polish-windows.zip | grep -v '/$' | grep -v shaders | head -60; echo '```'; } > notes.md
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
