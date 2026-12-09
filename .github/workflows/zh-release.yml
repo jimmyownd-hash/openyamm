@@ -14,13 +14,13 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: stage-windows-x64
-          run-id: 48182533372
+          run-id: 48341299236
           github-token: ${{ github.token }}
           path: win
       - name: Package
         run: |
-          (cd win && zip -r -9 ../OpenYAMM-3.11-gamepad-polish-windows.zip .)
-          { echo 'Test build (Windows, based on official 3.11): quick spells on Back + A/B/X/Y, D-pad repeat on screens, rumble when the party is hurt. Not yet tested in game.'; echo; echo '测试版（Windows，基于官方 3.11）：Back+A/B/X/Y 快捷法术 1-4，菜单里按住十字键连续移动，队伍受伤手柄震动。还没在游戏里测过。'; echo; echo 'zip contents / 压缩包内容:'; echo '```'; unzip -Z1 OpenYAMM-3.11-gamepad-polish-windows.zip | grep -v '/$' | grep -v shaders | head -60; echo '```'; } > notes.md
+          (cd win && zip -r -9 ../OpenYAMM-3.12-gamepad-polish-windows.zip .)
+          { echo 'Test build (Windows, based on official 3.12 main + PR 116): quick spells on Back + A/B/X/Y, D-pad repeat on screens, right stick press = inspect, rumble only on blows. Needs the 3.12 game. Not yet tested in game.'; echo; echo '测试版（Windows，基于官方 3.12）：Back+A/B/X/Y 快捷法术 1-4，菜单里按住十字键连续移动，右摇杆按下=查看，只有被打才震动。需要 3.12 的游戏。还没在游戏里测过。'; echo; echo 'zip contents / 压缩包内容:'; echo '```'; unzip -Z1 OpenYAMM-3.12-gamepad-polish-windows.zip | grep -v '/$' | grep -v shaders | head -60; echo '```'; } > notes.md
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
@@ -28,4 +28,4 @@ jobs:
           gh release delete gamepad-polish-test --yes --cleanup-tag || true
           gh release create gamepad-polish-test --prerelease --target "$GITHUB_SHA" \
             --title "Gamepad test build | 手柄测试版" --notes-file notes.md \
-            OpenYAMM-3.11-gamepad-polish-windows.zip
+            OpenYAMM-3.12-gamepad-polish-windows.zip
