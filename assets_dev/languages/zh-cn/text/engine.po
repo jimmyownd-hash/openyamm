@@ -876,6 +876,30 @@ msgstr "大主教"
 msgid "Master Wizard"
 msgstr "大魔法师"
 
+#: assets_dev/worlds/mm6/events/Global_mm6_mmmerge.lua:319
+msgid "HighPriest"
+msgstr "大主教"
+
+#: assets_dev/worlds/mm6/events/Global_mm6_mmmerge.lua:319
+msgid "MasterWizard"
+msgstr "大魔法师"
+
+#: assets_dev/worlds/mm6/events/Global_mm6_mmmerge.lua:319
+msgid "GreatDruid"
+msgstr "大德鲁伊"
+
+#: assets_dev/worlds/mm6/events/Global_mm6_mmmerge.lua:319
+msgid "ArchDruid"
+msgstr "德鲁伊长老"
+
+#: assets_dev/worlds/mm6/events/Global_mm6_mmmerge.lua:319
+msgid "WarriorMage"
+msgstr "战斗法师"
+
+#: assets_dev/worlds/mm6/events/Global_mm6_mmmerge.lua:319
+msgid "MasterArcher"
+msgstr "神箭手"
+
 # imported from packs (base v1.21)
 #: assets_dev/engine/data_tables/class_extra.txt:6 assets_dev/engine/data_tables/english/Global.txt:259 assets_dev/engine/data_tables/english/Global.txt:682
 #: assets_dev/engine/data_tables/english/class.txt:6
