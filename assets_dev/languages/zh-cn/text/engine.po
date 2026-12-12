@@ -122897,3 +122897,31 @@ msgstr "商人"
 #: assets_dev/engine/data_tables/decoration_data.txt:555
 msgid "tree69"
 msgstr "树"
+
+#: assets_dev/engine/data_tables/special_item_enchants.txt:78
+msgid "Increases effect of all Arcane spells."
+msgstr "增强所有奥术法术的效果。"
+
+#: assets_dev/engine/data_tables/special_item_enchants.txt:79
+msgid "Increases effect of all Summoning spells."
+msgstr "增强所有召唤术法术的效果。"
+
+#: assets_dev/engine/rulesets/maw/content/npc_respec_patch.txt:13
+msgid "The Recluse"
+msgstr "隐士"
+
+#: assets_dev/engine/layers/summoner/monster_data.append.txt
+msgid "Summoner Bear"
+msgstr "召唤熊"
+
+#: assets_dev/engine/layers/summoner/monster_data.append.txt
+msgid "Summoner Imp"
+msgstr "召唤小恶魔"
+
+#: assets_dev/engine/layers/summoner/monster_data.append.txt
+msgid "Summoner Pit Fiend"
+msgstr "召唤深渊魔"
+
+#: assets_dev/engine/layers/summoner/monster_data.append.txt
+msgid "Summoner Archdevil"
+msgstr "召唤大魔鬼"
