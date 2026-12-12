@@ -122893,3 +122893,7 @@ msgstr "商人"
 #~ msgid ""
 #~ "The village of Rust will always be in your debt for finding the Ancient Troll Home."
 #~ msgstr "铁锈镇将永远感激你找到了巨魔古老家园。"
+
+#: assets_dev/engine/data_tables/decoration_data.txt:555
+msgid "tree69"
+msgstr "树"
